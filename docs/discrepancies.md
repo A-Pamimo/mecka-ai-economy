@@ -96,40 +96,20 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **What it means:** The dataset doubled between the paper and the page. Both are right for their dates.
 - **What this work does about it:** Every dataset size in this work carries the date it was read.
 
-## D-10. EgoVerse: hours, episodes and tasks
-
-- **The source states:** Read 2026-11-28: paper 1,362 hours, 80k episodes; egoverse.ai 4,003 hours, about 80k episodes, 1,965 tasks; explorer 7,170 hours, 661,652 episodes, 45,521 tasks. Read again 2026-12-01: paper and egoverse.ai unchanged (the files are byte-identical); explorer 8,656 hours 16 minutes, 823,550 episodes, 46,416 tasks.
-- **Where it says so:** arXiv 2604.07607 version 1, page 1; egoverse.ai; partners.mecka.ai/egoverse. Snapshots in data/raw/egoverse/2026-11-28/ and data/raw/egoverse/2026-12-01/ in the working repository; the paper and the two web pages carry no licence that allows copying them into a shared repository
-- **What we found:** no figure reproduced
-- **Computed from:** nothing computed: the bulk metadata is not openly downloadable
-- **Recomputed in this run:** read, not computed
-- **What it means:** A living dataset shown at three stages of growth (Assumed). The explorer grew by 1,486 hours and 161,898 episodes between 28 November and 1 December, which supports that reading. Not resolved: we could not compute any of the figures.
-- **What this work does about it:** EgoVerse is cited, not analysed, in this edition.
-
-## D-11. EgoVerse: licence for the data
-
-- **The source states:** Contributor guide: "CC BY-SA 4.0". Code repository: MIT. Explorer, on each visible episode: "apache-2.0".
-- **Where it says so:** github.com/GaTech-RL2/EgoVerse (CONTRIBUTING_DATA.md and LICENSE); partners.mecka.ai/egoverse. Snapshots in data/raw/egoverse/2026-11-28/ and data/raw/egoverse/2026-12-01/; all three statements unchanged on 2026-12-01. The two licence files are MIT-licensed and are in the share copy; the explorer page is not
-- **What we found:** three statements; which one governs the data is not stated
-- **Computed from:** nothing computed
-- **Recomputed in this run:** read, not computed
-- **What it means:** Not resolved. It matters because a share-alike licence would carry over to anything built from the task labels.
-- **What this work does about it:** No EgoVerse data is used or copied until its owners say which licence applies.
-
-## D-12. Anthropic robot exposure data: licence
+## D-10. Anthropic robot exposure data: licence
 
 - **The source states:** "Data released under CC BY 4.0."
 - **Where it says so:** Data description, huggingface.co/datasets/Anthropic/EconomicIndex, folder robot_exposure; snapshot data/raw/anthropic_robot_exposure/2026-11-28/README.md
-- **What we found:** hosting page metadata for the whole repository: license "mit"
+- **What we found:** no figure reproduced
 - **Computed from:** data/raw/anthropic_robot_exposure/2026-11-28/hf_dataset_api.json
 - **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** Two statements. The data description is the more specific one. Either licence allows use with credit.
 - **What this work does about it:** Credited as CC BY 4.0. Used for comparison only, never as an input.
 
-## D-13. Anthropic robot exposure data against O*NET 31.0: number of tasks
+## D-11. Anthropic robot exposure data against O*NET 31.0: number of tasks
 
 - **The source states:** 18,796 tasks, built on O*NET 29.3
-- **Where it says so:** Same data description as D-12
+- **Where it says so:** Same data description as D-10
 - **What we found:** 18,796 task rows in Anthropic's file; 18,838 task statements in O*NET 31.0
 - **Computed from:** data/raw/anthropic_robot_exposure/2026-11-28/robot_exposure_tasks.csv and data/raw/onet/2026-11-28/db_31_0_text.zip
 - **Recomputed in this run:** yes

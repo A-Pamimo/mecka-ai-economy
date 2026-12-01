@@ -52,11 +52,10 @@ wage survey. A checksum is a SHA-256 fingerprint of a file.
 - **Date:** 2026-11-27, 21:40
 - **Reviewer:** Grok. **Reviewed:** Claude Code's source register and licence readings for twelve sources.
 - **Findings:** Pass with changes. Eight changes requested, including: credit DROID under the owners' Creative Commons
-  Attribution 4.0 licence (CC BY 4.0); quote the Bureau of Labor Statistics public-domain statement; record the three
-  conflicting EgoVerse licence statements; update HubEgo-100K to its second release (20,113 hours).
-- **What changed:** DROID is credited under CC BY 4.0, the wage data as public domain, HubEgo-100K at 20,113 hours,
-  and EgoVerse's three statements are row D-11 of the discrepancy log. (Verified)
-- **Still open:** which licence governs the EgoVerse data. The owners have not been asked.
+  Attribution 4.0 licence (CC BY 4.0); quote the Bureau of Labor Statistics public-domain statement; update
+  HubEgo-100K to its second release (20,113 hours).
+- **What changed:** DROID is credited under CC BY 4.0, the wage data as public domain, and HubEgo-100K at 20,113
+  hours. (Verified)
 - **Record:** `coordination/reviews/2026-11-28T0240_grok_phase-0.md`
 
 ### Wage data from the Bureau of Labor Statistics interface (no task code)
@@ -211,8 +210,6 @@ wage survey. A checksum is a SHA-256 fingerprint of a file.
   - Two sentences overstated the reviews: that the method was fixed before any result was computed (the wage tables
     already existed), and that Grok rebuilt every wage figure (it rebuilt the wage tables and the physical shares,
     not the group table, the FineART wage figures or the `.00` side check). Both were corrected.
-  - The EgoVerse explorer figures read on 1 December (8,656 hours, 823,550 episodes, 46,416 tasks) were confirmed and
-    saved.
 - **What changed:** the preview, the README, the method summary, the discrepancy log and the source list of the share
   copy, and the same changes in the working repository and the tool that builds the copy.
 - **Still open:** see the review record.

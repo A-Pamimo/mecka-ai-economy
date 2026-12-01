@@ -80,8 +80,6 @@ A match here means the label describes the same kind of action as the work activ
 
 Not done yet: checking the matching against human labels, which the method requires before anything is published; the model review that would add physical work filed under other headings; and any measure of what robots have actually learned to do.
 
-Left out for now: EgoVerse. Its public pages name three different licences for the data. They also showed three different sizes when read on 28 November: 1,362 hours in the paper, 4,003 on egoverse.ai, and 7,170 in the explorer hosted on Mecka's partner site (partners.mecka.ai/egoverse). When the pages were read again on 1 December, the explorer showed 8,656 hours, 823,550 episodes and 46,416 tasks, while the paper and egoverse.ai were unchanged. The three sizes are probably one growing dataset seen at three dates. Nothing from it is used here until the licence is clear.
-
 ## Where sources and their own files differ
 
 Dataset pages, papers and files do not always give the same number. A difference is not an error by default. The ones that touch this note:
@@ -90,7 +88,7 @@ Dataset pages, papers and files do not always give the same number. A difference
 - **HubEgo-100K.** The page's headline is 20,113 hours, and its frame count divided by 30 frames a second gives 20,106 hours. Both are right. The headline is real video length, which I recomputed from the episode files as 20,113.12 hours, and the cameras run slightly under 30 frames a second. Where this work uses HubEgo hours it uses real video length, as the owners do.
 - **NVIDIA Human-1M.** The published totals match the files exactly. Of the 100,000 hours, 46,165 are not assigned to any occupation group, so the shares above cover the other 53,835.
 
-The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`. Six of its 16 entries name a snapshot that is not part of this copy, because its licence does not clearly allow sharing it: D-01 and D-06 (the DROID and Open X-Embodiment project pages), D-05 and D-12 (records from the Hugging Face website), and D-10 and D-11 (the EgoVerse paper and web pages). D-02 and D-03 rest on the same DROID project page as D-01. Every computed figure in the log is recomputed in this copy except one, in D-12, which the log marks as carried over from the working repository.
+The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`. Four of its 14 entries name a snapshot that is not part of this copy, because its licence does not clearly allow sharing it: D-01 and D-06 (the DROID and Open X-Embodiment project pages), and D-05 and D-10 (records from the Hugging Face website). D-02 and D-03 rest on the same DROID project page as D-01. Every computed figure in the log is recomputed in this copy except one, in D-10, which the log marks as carried over from the working repository.
 
 ## What this could become
 
@@ -101,8 +99,6 @@ The same pipeline takes any dataset's task list as input. Given a private catalo
 1. Is "recorded data against wage bill" a useful lens for deciding what to collect?
 2. Is the occupation-group level enough, or does it need to go down to individual work activities?
 3. Should human video and robot data be counted together or kept apart? They are kept apart here.
-4. Which licence governs the EgoVerse data, and which of its published sizes is current? I would like to include it.
-
 ---
 
 ## References
@@ -117,10 +113,6 @@ Full details for everything named in this note. CC BY 4.0 means the Creative Com
 - **FineART.** Choghari, J., Kooijmans, P., Agarwal, M., Ciftci, Y. U., Doriwala, A., Weaver, C., Sivapurapu, M., Yang, K., Wolf, T., Lee, J. and Mannam, P. (2026). "FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation." [arXiv 2609.36416](https://arxiv.org/abs/2609.36416). Released by Scale AI and Hugging Face LeRobot at [huggingface.co/datasets/lerobot/FineART](https://huggingface.co/datasets/lerobot/FineART). CC BY 4.0.
 - **DROID.** Khazatsky, A., Pertsch, K. and co-authors (2024). "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset." [arXiv 2403.12945](https://arxiv.org/abs/2403.12945). CC BY 4.0 as stated in the paper. The files used here come from a third-party copy, cadene/droid_1.0.1 on Hugging Face.
 - **HubEgo-100K.** Amirian, J., Kiani, A., Schaeffer, L., Sprecher, T., Taha, M. and Yadati, K. (2026). "HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning." [arXiv 2611.21938](https://arxiv.org/abs/2611.21938). Dataset by Hub Labs (Hub Data, Inc.) at [huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K). CC BY 4.0.
-
-### Named but not used
-
-- **EgoVerse.** Punamiya, R., Kareer, S., Liu, Z. and co-authors (2026). "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World." [arXiv 2604.07607](https://arxiv.org/abs/2604.07607). Project page: [egoverse.ai](https://egoverse.ai). Code and contributor guide: [github.com/GaTech-RL2/EgoVerse](https://github.com/GaTech-RL2/EgoVerse). Explorer: [partners.mecka.ai/egoverse](https://partners.mecka.ai/egoverse).
 
 ### Earlier work
 
