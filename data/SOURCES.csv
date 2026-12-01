@@ -1,0 +1,8 @@
+file,licence,credit,sha256
+data/raw/onet/2026-11-28/db_31_0_text.zip,CC BY 4.0,"O*NET 31.0 Database, U.S. Department of Labor, Employment and Training Administration",6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9
+data/raw/oews_national/2026-11-29/oesm25nat/national_M2025_dl.xlsx,Public domain,"Occupational Employment and Wage Statistics, May 2025, U.S. Bureau of Labor Statistics",852250997ceff9b721ff68f63e877d818f9c1ec8b1b69dd367958faedd5282b2
+data/raw/nvidia_human_1m/2026-11-28/bls_work_index.json.gz,CC BY 4.0,NVIDIA PhysicalAI Human-1M (100K-hour subset) and Explorer,f61a483f3158d05176eb6566651ea7fce0c8ab870f2fb55acdde3daaa32806d3
+data/raw/fineart/2026-11-29/episodes_file-000.parquet,CC BY 4.0,"FineART, Scale AI and Hugging Face LeRobot",79f5c49d6b677468f81de4a54da74ba7fbfd5fa65d0c294f030242ee605342c9
+data/raw/fineart/2026-11-29/info.json,CC BY 4.0,"FineART, Scale AI and Hugging Face LeRobot",ab373b0ac887217a0a7618b36d0f566f814ef00d94ed30b294b1723fba63a7f5
+data/raw/droid/2026-11-29/episodes.jsonl,CC BY 4.0 (stated in the owners' paper; file taken from a third-party copy),"DROID, Khazatsky, Pertsch and co-authors",410a90ae3dae52d3a1b88e4054a4e81764b67cfa27453a991834c89dd3a245a9
+data/raw/droid/2026-11-29/info.json,CC BY 4.0 (stated in the owners' paper; file taken from a third-party copy),"DROID, Khazatsky, Pertsch and co-authors",055ede1e3f537b1a8e76209afed4273639f2bec1d4e3dcc9474b1e860db02225

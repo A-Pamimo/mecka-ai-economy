@@ -1,0 +1,6 @@
+{
+ "datasets_not_included": [
+  "hubego_100k"
+ ],
+ "note": "This copy leaves these datasets out. src/s4_labels.py and src/checks.py skip them."
+}
