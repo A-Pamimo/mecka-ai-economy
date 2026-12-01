@@ -1,0 +1,17 @@
+iwa_id,intermediate_work_activity,in_core_physical,wage_bill_usd_bn,wage_bill_as_share_of_core_physical,share_of_matched_hours_fineart_claude,share_of_matched_hours_fineart_gemini,share_of_matched_hours_droid_sample_gemini
+4.A.3.a.2.ak,Stock supplies or products.,1,61.88,0.0342,0.3222,0.1733,0.0000
+4.A.3.a.1.j,"Move materials, equipment, or supplies.",1,54.98,0.0304,0.3049,0.1452,0.6400
+4.A.2.a.2.b,Sort materials or products.,0,34.49,0.0191,0.2643,0.4567,0.0000
+4.A.3.a.1.o,Provide food or beverage services.,1,61.94,0.0342,0.0413,0.0330,0.0000
+4.A.3.a.2.ap,Package objects.,1,46.49,0.0257,0.0362,0.0302,0.0000
+4.A.3.a.2.k,Prepare medical equipment or work areas for use.,1,14.84,0.0082,0.0107,0.0000,0.0000
+4.A.3.a.2.ah,Connect components or supply lines to equipment or tools.,1,20.24,0.0112,0.0062,0.0000,0.0000
+4.A.3.a.2.h,Arrange displays or decorations.,1,27.98,0.0155,0.0059,0.0000,0.0429
+4.A.3.a.1.e,Dispose of waste or debris.,1,46.84,0.0259,0.0044,0.0054,0.0000
+4.A.3.a.1.f,"Load products, materials, or equipment for transportation or further processing.",1,66.33,0.0367,0.0039,0.1295,0.0254
+4.A.3.a.1.c,"Clean tools, equipment, facilities, or work areas.",1,197.98,0.1094,0.0001,0.0141,0.1489
+4.A.3.a.2.a,Build structures.,1,30.55,0.0169,0.0000,0.0125,0.0000
+4.A.3.a.1.a,Prepare mixtures or solutions.,1,34.29,0.0190,0.0000,0.0000,0.0567
+4.A.3.a.1.g,Perform general construction or extraction activities.,1,28.15,0.0156,0.0000,0.0000,0.0561
+4.A.3.a.2.ao,Position materials or components for assembly.,1,24.24,0.0134,0.0000,0.0000,0.0187
+4.A.3.a.2.d,Assemble equipment or components.,1,37.42,0.0207,0.0000,0.0000,0.0113

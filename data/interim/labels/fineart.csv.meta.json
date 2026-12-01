@@ -1,0 +1,11 @@
+{
+ "output": "data/interim/labels/fineart.csv",
+ "rows": 151,
+ "sha256": "3c542dccdd7e8fc2380ccd0821a58dd07415b26f52ca6d0a553db9cdbb18d086",
+ "code": "src/s4_labels.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/raw/fineart/2026-11-29/episodes_file-000.parquet": "79f5c49d6b677468f81de4a54da74ba7fbfd5fa65d0c294f030242ee605342c9",
+  "data/raw/fineart/2026-11-29/info.json": "ab373b0ac887217a0a7618b36d0f566f814ef00d94ed30b294b1723fba63a7f5"
+ }
+}

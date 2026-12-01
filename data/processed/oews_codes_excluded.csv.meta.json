@@ -1,0 +1,12 @@
+{
+ "output": "data/processed/oews_codes_excluded.csv",
+ "rows": 47,
+ "sha256": "802daad6c22c30cdaf602798d6bac6b6fd984a7d9b843b805d88b6c80fdededa",
+ "code": "src/s2_wages.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/raw/onet/2026-11-28/db_31_0_text.zip": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9",
+  "data/raw/oews_national/2026-11-29/oesm25nat/national_M2025_dl.xlsx": "852250997ceff9b721ff68f63e877d818f9c1ec8b1b69dd367958faedd5282b2",
+  "config/oews_combined_groups.csv": "ece1a456f0d2f3a853ac9ac98c4c31fafc9e44273df5ea2120e3b6a5779e7be7"
+ }
+}

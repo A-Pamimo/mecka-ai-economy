@@ -1,0 +1,13 @@
+{
+ "output": "outputs/preview/iwa_shares.csv",
+ "rows": 16,
+ "sha256": "4608cdc7dea6cba20b6a7bb0dba9e4336d7d8828b650e2ce65fbc682e321e6b3",
+ "code": "src/preview/p3_numbers.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/interim/preview/fineart_matches_claude.csv": "9f19e72ac7d1a4effbc2f1bf1204019b340886747ccd2bd024aa5be05d607018",
+  "data/interim/preview/fineart_matches_gemini.csv": "2da5c648c9548ad60c50a2b1a9ed09fdfb86c90b003cd8d21d3e3199afdc5d90",
+  "data/interim/preview/droid_matches_gemini.csv": "44b4d1fe04ec6d837889d784d705e3d93b4f410b9333f68f29cae46327eb343d",
+  "data/processed/activity_wage_bill.csv": "fe72ad97575b585b67ccbe4854d6fe5accc6187b14d023ac132f7c4ac35a709a"
+ }
+}

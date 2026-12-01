@@ -1,0 +1,10 @@
+{
+ "output": "data/interim/nvidia_own_groups.csv",
+ "rows": 25,
+ "sha256": "154df054f331c13760ddd0aa9cda8481c915b1310a65f042533e229ed3c31e19",
+ "code": "src/s4_labels.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/raw/nvidia_human_1m/2026-11-28/bls_work_index.json.gz": "f61a483f3158d05176eb6566651ea7fce0c8ab870f2fb55acdde3daaa32806d3"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "output": "outputs/preview/group_nvidia_vs_wages.csv",
+ "rows": 21,
+ "sha256": "95e7bd206b308458b8958822156589e02c95cb12af9bd2e8677ce0053ca36157",
+ "code": "src/preview/p3_numbers.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/interim/nvidia_own_groups.csv": "154df054f331c13760ddd0aa9cda8481c915b1310a65f042533e229ed3c31e19",
+  "config/nvidia_group_map.csv": "3b71f508b39596d62b4e8dee7dcdfb7398180e5918c61afbda628aee9e38ed1e",
+  "data/raw/oews_national/2026-11-29/oesm25nat/national_M2025_dl.xlsx": "852250997ceff9b721ff68f63e877d818f9c1ec8b1b69dd367958faedd5282b2",
+  "data/processed/occupation_wage_bill.csv": "57447402511701a15371e305386e8e384e255a99b78929370b310eb4417158d0"
+ }
+}

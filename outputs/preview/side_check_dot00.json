@@ -1,0 +1,11 @@
+{
+ "main_equal_split_core_physical_share": 0.168803,
+ "all_to_dot00_core_physical_share": 0.166391,
+ "six_digit_codes_with_several_onet_occupations": 67,
+ "of_which_have_a_dot00_occupation_and_were_changed": 52,
+ "inputs": {
+  "data/processed/occupation_wage_bill.csv": "57447402511701a15371e305386e8e384e255a99b78929370b310eb4417158d0",
+  "data/processed/work_activities.csv": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e"
+ },
+ "code": "src/preview/p4_dot00_check.py"
+}

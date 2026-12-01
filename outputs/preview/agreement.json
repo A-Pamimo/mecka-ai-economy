@@ -1,0 +1,165 @@
+{
+ "agreement_hours": {
+  "total_hours": 1717.9,
+  "both_matched": 1156.5,
+  "exact_activity": 614.3,
+  "same_intermediate_activity": 675.1,
+  "same_activity_or_both_goods_handling": 1156.5,
+  "neither_matched": 164.9,
+  "only_claude_matched": 342.1,
+  "only_gemini_matched": 54.5
+ },
+ "matched_share": {
+  "fineart_claude": 0.8723,
+  "fineart_gemini": 0.7049,
+  "droid_sample_gemini": 0.2068
+ },
+ "top5": {
+  "fineart_claude": [
+   [
+    "Stock supplies or products.",
+    0.3222
+   ],
+   [
+    "Move materials, equipment, or supplies.",
+    0.3049
+   ],
+   [
+    "Sort materials or products.",
+    0.2643
+   ],
+   [
+    "Provide food or beverage services.",
+    0.0413
+   ],
+   [
+    "Package objects.",
+    0.0362
+   ]
+  ],
+  "fineart_gemini": [
+   [
+    "Sort materials or products.",
+    0.4567
+   ],
+   [
+    "Stock supplies or products.",
+    0.1733
+   ],
+   [
+    "Move materials, equipment, or supplies.",
+    0.1452
+   ],
+   [
+    "Load products, materials, or equipment for transportation or further processing.",
+    0.1295
+   ],
+   [
+    "Provide food or beverage services.",
+    0.033
+   ]
+  ],
+  "droid_sample_gemini": [
+   [
+    "Move materials, equipment, or supplies.",
+    0.64
+   ],
+   [
+    "Clean tools, equipment, facilities, or work areas.",
+    0.1489
+   ],
+   [
+    "Prepare mixtures or solutions.",
+    0.0567
+   ],
+   [
+    "Perform general construction or extraction activities.",
+    0.0561
+   ],
+   [
+    "Arrange displays or decorations.",
+    0.0429
+   ]
+  ]
+ },
+ "core_physical_wage_bill_usd_bn": 1809.6,
+ "goods_handling_family": {
+  "activities": [
+   "Load products, materials, or equipment for transportation or further processing.",
+   "Move materials, equipment, or supplies.",
+   "Package objects.",
+   "Sort materials or products.",
+   "Stock supplies or products."
+  ],
+  "note": "list written after the matches were seen; see the comment in src/preview/p3_numbers.py"
+ },
+ "agreement_share_of_both_matched_hours": {
+  "exact_activity": 0.5312,
+  "same_intermediate_activity": 0.5837,
+  "same_activity_or_both_goods_handling": 1.0
+ },
+ "fineart_claude_iwas_holding_90pct_of_hours": {
+  "count": 4,
+  "names": [
+   "Stock supplies or products.",
+   "Move materials, equipment, or supplies.",
+   "Sort materials or products.",
+   "Provide food or beverage services."
+  ],
+  "inside_physical_total": {
+   "names": [
+    "Stock supplies or products.",
+    "Move materials, equipment, or supplies.",
+    "Provide food or beverage services."
+   ],
+   "wage_bill_usd_bn": 178.8,
+   "share_of_core_physical_wage_bill": 0.0988,
+   "share_of_matched_hours": 0.6684
+  },
+  "outside_physical_total": {
+   "names": [
+    "Sort materials or products."
+   ],
+   "wage_bill_usd_bn": 34.5,
+   "share_of_matched_hours": 0.2643
+  },
+  "rest_of_physical_total": {
+   "share_of_core_physical_wage_bill": 0.9012,
+   "matched_hours": 100.9,
+   "share_of_matched_hours": 0.0673
+  },
+  "wage_bill_all_named_activities_usd_bn": 213.3
+ },
+ "fineart_gemini_iwas_holding_90pct_of_hours": {
+  "count": 4,
+  "names": [
+   "Sort materials or products.",
+   "Stock supplies or products.",
+   "Move materials, equipment, or supplies.",
+   "Load products, materials, or equipment for transportation or further processing."
+  ],
+  "inside_physical_total": {
+   "names": [
+    "Stock supplies or products.",
+    "Move materials, equipment, or supplies.",
+    "Load products, materials, or equipment for transportation or further processing."
+   ],
+   "wage_bill_usd_bn": 183.2,
+   "share_of_core_physical_wage_bill": 0.1012,
+   "share_of_matched_hours": 0.448
+  },
+  "outside_physical_total": {
+   "names": [
+    "Sort materials or products."
+   ],
+   "wage_bill_usd_bn": 34.5,
+   "share_of_matched_hours": 0.4567
+  },
+  "rest_of_physical_total": {
+   "share_of_core_physical_wage_bill": 0.8988,
+   "matched_hours": 115.3,
+   "share_of_matched_hours": 0.0952
+  },
+  "wage_bill_all_named_activities_usd_bn": 217.7
+ }
+}

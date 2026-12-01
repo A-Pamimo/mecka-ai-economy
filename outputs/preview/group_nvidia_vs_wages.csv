@@ -1,0 +1,22 @@
+soc_major_group,occupation_group,nvidia_assigned_hours,share_of_nvidia_assigned_hours,wage_bill_usd_bn,share_of_all_wages,core_physical_wage_bill_usd_bn,share_of_core_physical_wages,hours_share_over_physical_wage_share
+35,Food Preparation and Serving Related,15604.6,0.2899,508.2,0.0468,270.2,0.1493,1.94
+37,Building and Grounds Cleaning and Maintenance,12599.0,0.2340,185.9,0.0171,144.4,0.0798,2.93
+53,Transportation and Material Moving,10919.5,0.2028,681.8,0.0628,312.9,0.1729,1.17
+51,Production,8614.7,0.1600,442.0,0.0407,204.6,0.1131,1.42
+47,Construction and Extraction,2118.3,0.0393,419.9,0.0387,235.1,0.1299,0.30
+45,"Farming, Fishing, and Forestry",1268.1,0.0236,18.1,0.0017,7.8,0.0043,5.48
+27,"Arts, Design, Entertainment, Sports, and Media",1172.1,0.0218,163.3,0.0151,16.7,0.0092,2.36
+41,Sales and Related,505.7,0.0094,737.8,0.0680,42.5,0.0235,0.40
+43,Office and Administrative Support,486.8,0.0090,915.4,0.0844,78.2,0.0432,0.21
+39,Personal Care and Service,219.6,0.0041,133.7,0.0123,28.4,0.0157,0.26
+19,"Life, Physical, and Social Science",175.8,0.0033,139.4,0.0128,8.7,0.0048,0.68
+49,"Installation, Maintenance, and Repair",121.5,0.0023,385.4,0.0355,193.1,0.1067,0.02
+25,Educational Instruction and Library,28.8,0.0005,614.7,0.0567,35.8,0.0198,0.03
+29+31,Healthcare Practitioners and Technical / Healthcare Support,0.1,0.0000,1390.2,0.1282,149.8,0.0828,0.00
+15,Computer and Mathematical,0.1,0.0000,631.6,0.0582,10.9,0.0060,0.00
+17,Architecture and Engineering,0.0,0.0000,279.6,0.0258,11.1,0.0062,0.00
+13,Business and Financial Operations,0.0,0.0000,1003.5,0.0925,0.7,0.0004,0.00
+21,Community and Social Service,0.0,0.0000,169.2,0.0156,0.3,0.0002,0.00
+23,Legal,0.0,0.0000,182.1,0.0168,0.0,0.0000,
+11,Management,0.0,0.0000,1617.1,0.1491,6.7,0.0037,0.00
+33,Protective Service,0.0,0.0000,229.3,0.0211,51.6,0.0285,0.00

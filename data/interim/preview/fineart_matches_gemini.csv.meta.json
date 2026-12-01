@@ -1,0 +1,12 @@
+{
+ "output": "data/interim/preview/fineart_matches_gemini.csv",
+ "rows": 151,
+ "sha256": "2da5c648c9548ad60c50a2b1a9ed09fdfb86c90b003cd8d21d3e3199afdc5d90",
+ "code": "src/preview/p2_gemini_matches.py",
+ "built_on_commit": "27f08afd9a1e2b24d0a973f4e3d2a248e1a1d2ad",
+ "inputs": {
+  "data/interim/labels/fineart.csv": "3c542dccdd7e8fc2380ccd0821a58dd07415b26f52ca6d0a553db9cdbb18d086",
+  "data/processed/work_activities.csv": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e",
+  "prompts/preview_match_v1.md": "3584aa30f35e1df8b87cdf6b4a675ad924d9b5a813a4024a348b6c112ef93803"
+ }
+}

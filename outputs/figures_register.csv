@@ -1,0 +1,21 @@
+figure,value,where_used,source_file,code
+Wage bill coverage of national total,98.8%,outputs/preview/PREVIEW.md,evals/results/groundwork_checks.json,src/checks.py
+Number of automatic checks,"42 passed, 0 failed",outputs/preview/PREVIEW.md,evals/results/groundwork_checks.json,src/checks.py
+Core physical wage bill,$1.81 trillion; 16.9% of joined wage bill (written as 17%),outputs/preview/PREVIEW.md,data/processed/activity_wage_bill.csv,src/s3_activity_wages.py
+Range of physical share across eight ways of splitting pay,16.6% to 18.0%: seven pipeline variants give 16.67% to 18.04%; the .00 side check gives 16.64%,outputs/preview/PREVIEW.md,data/processed/activity_wage_bill_variants.csv; outputs/preview/side_check_dot00.json,src/s3_activity_wages.py; src/preview/p4_dot00_check.py
+NVIDIA assigned hours and group shares,"53,835 hours; shares per group",outputs/preview/PREVIEW.md,outputs/preview/group_nvidia_vs_wages.csv,src/preview/p3_numbers.py
+NVIDIA unassigned hours,"46,165 of 100,000 hours (46%)",outputs/preview/PREVIEW.md,docs/discrepancies.csv row M-03,src/discrepancies.py
+Physical wage share per occupation group,per group; 21 rows,outputs/preview/PREVIEW.md,outputs/preview/group_nvidia_vs_wages.csv,src/preview/p3_numbers.py
+Food and cleaning: 52% of hours and 23% of physical wages,0.2899+0.2340; 0.1493+0.0798,outputs/preview/PREVIEW.md,outputs/preview/group_nvidia_vs_wages.csv,src/preview/p3_numbers.py
+"Construction, repair, healthcare: 32% of physical wages and 4% of hours",0.1299+0.1067+0.0828; 0.0393+0.0023+0.0000,outputs/preview/PREVIEW.md,outputs/preview/group_nvidia_vs_wages.csv,src/preview/p3_numbers.py
+"Farming, fishing and forestry: ratio 5.5, 2.4% of hours, 0.4% of physical wages",5.48; 0.0236; 0.0043,outputs/preview/PREVIEW.md,outputs/preview/group_nvidia_vs_wages.csv,src/preview/p3_numbers.py
+Labelled open robot hours,"1,717.9 (FineART) + 366.9 (DROID labelled) = about 2,085",outputs/preview/PREVIEW.md,data/interim/labels/fineart.csv; data/interim/labels/droid.csv,src/s4_labels.py
+FineART: four activity kinds hold 90% of matched hours,"stock, move, sort, set tables (first matcher); sort, stock, move, load (second matcher)",outputs/preview/PREVIEW.md,outputs/preview/agreement.json,src/preview/p3_numbers.py
+FineART: wage bill of the three kinds inside the physical total,"$178.8bn, 9.9% of the core physical wage bill (first matcher); $183.2bn, 10.1% (second matcher)",outputs/preview/PREVIEW.md,"outputs/preview/agreement.json, key inside_physical_total",src/preview/p3_numbers.py
+Sorting sits outside the physical total,"$34.5bn; 26% of matched hours (first matcher), 46% (second matcher)",outputs/preview/PREVIEW.md,"outputs/preview/agreement.json, key outside_physical_total",src/preview/p3_numbers.py
+FineART hours covering the rest of physical wages,"100.9 hours (first matcher), 115.3 hours (second matcher), against 90% of the core physical wage bill",outputs/preview/PREVIEW.md,"outputs/preview/agreement.json, key rest_of_physical_total",src/preview/p3_numbers.py
+Agreement on exact activity,"614.3 of 1,156.5 both-matched hours = 53%",outputs/preview/PREVIEW.md,outputs/preview/agreement.json,src/preview/p3_numbers.py
+Every disagreement stays inside five goods-handling activities,"1,156.5 of 1,156.5 both-matched hours are the same intermediate activity or both inside the five; the list of five was written after the matches were seen",outputs/preview/PREVIEW.md,"outputs/preview/agreement.json, key same_activity_or_both_goods_handling",src/preview/p3_numbers.py
+DROID sample unmatched,229 of 300 labels (76%) with no match,outputs/preview/PREVIEW.md,data/interim/preview/droid_matches_gemini.csv,src/preview/p2_gemini_matches.py
+DROID sizes,"paper 76k episodes and 350 hours; files 95,600 episodes and 511.3 hours; 366.9 labelled hours",outputs/preview/PREVIEW.md,docs/discrepancies.csv rows D-01 and D-02,src/discrepancies.py
+HubEgo-100K hours,"headline 20,113; real video length 20,113.12; frames at 30 per second 20,106.3",outputs/preview/PREVIEW.md,docs/discrepancies.csv row D-07,src/discrepancies.py

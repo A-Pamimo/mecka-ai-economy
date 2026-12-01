@@ -1,0 +1,12 @@
+{
+ "output": "data/interim/preview/droid_matches_gemini.csv",
+ "rows": 300,
+ "sha256": "44b4d1fe04ec6d837889d784d705e3d93b4f410b9333f68f29cae46327eb343d",
+ "code": "src/preview/p2_gemini_matches.py",
+ "built_on_commit": "27f08afd9a1e2b24d0a973f4e3d2a248e1a1d2ad",
+ "inputs": {
+  "data/interim/labels/droid.csv": "0731dfe5a8e9cf8a3f3a13950eda73ace7a0506c47f9542204f453fcdbdb377a",
+  "data/processed/work_activities.csv": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e",
+  "prompts/preview_match_v1.md": "3584aa30f35e1df8b87cdf6b4a675ad924d9b5a813a4024a348b6c112ef93803"
+ }
+}

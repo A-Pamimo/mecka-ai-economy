@@ -1,0 +1,11 @@
+{
+ "output": "data/interim/preview/fineart_matches_claude.csv",
+ "rows": 151,
+ "sha256": "9f19e72ac7d1a4effbc2f1bf1204019b340886747ccd2bd024aa5be05d607018",
+ "code": "src/preview/p1_fineart_match.py",
+ "built_on_commit": "27f08afd9a1e2b24d0a973f4e3d2a248e1a1d2ad",
+ "inputs": {
+  "data/interim/labels/fineart.csv": "3c542dccdd7e8fc2380ccd0821a58dd07415b26f52ca6d0a553db9cdbb18d086",
+  "data/processed/work_activities.csv": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e"
+ }
+}

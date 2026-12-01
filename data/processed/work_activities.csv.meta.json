@@ -1,0 +1,10 @@
+{
+ "output": "data/processed/work_activities.csv",
+ "rows": 2087,
+ "sha256": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e",
+ "code": "src/s1_physical.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/raw/onet/2026-11-28/db_31_0_text.zip": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9"
+ }
+}

@@ -1,0 +1,301 @@
+label,label_raw,hours,episodes,same_ids,same_titles,related_titles,answered
+flick the right switch off,Flick the right switch off,0.0030,1.0000,,,,1
+put the glass cup inside the sink,Put the glass cup inside the sink,0.0033,1.0000,,,"Move materials, equipment, or supplies.",1
+take the object out of the mug and put it on the table,Take the object out of the mug and put it on the table,0.0044,1.0000,,,"Move materials, equipment, or supplies.",1
+place the blue pen inside the blue bowl,Place the blue pen inside the blue bowl,0.0030,1.0000,,,"Move materials, equipment, or supplies.",1
+open the drawer of the wooden box on the left,Open the drawer of the wooden box on the left,0.0030,1.0000,,,,1
+lift the blue and white dice and put it on top of the dice to the far right,Lift the blue and white dice and put it on top of the dice to the far right,0.0061,1.0000,,,"Move materials, equipment, or supplies.",1
+put the blue lego brick in the open drawer then close the drawer,Put the blue lego brick in the open drawer then close the drawer,0.0626,25.0000,,,"Move materials, equipment, or supplies.",1
+place the papers on the countertop inside the bin on the right,Place the papers on the countertop inside the bin on the right,0.0192,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+use the cloth to wipe the side of the couch,Use the cloth to wipe the side of the couch,0.0079,1.0000,,,Maintain clean work areas.|Clean work areas.,1
+open the glass cabinet door pick up one blue cup and place it on the bottom shelf of the cabinet door,"Open the glass cabinet door, pick up one blue cup and place it on the bottom shelf of the cabinet door",0.0107,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up one bottle from the table and place it on the tray,Pick up one bottle from the table and place it on the tray,0.0059,1.0000,,,"Move materials, equipment, or supplies.",1
+rub the white board,Rub the white board,0.0079,1.0000,,,Maintain clean work areas.|Clean work areas.,1
+flip the two paper cups,Flip the two paper cups,0.0041,1.0000,,,,1
+move the cloth off of the tray,move the cloth off of the tray,0.0040,1.0000,,,"Move materials, equipment, or supplies.",1
+put the red sachet on the right side of the wooden stand at the front of the counter,Put the red sachet on the right side of the wooden stand at the front of the counter,0.0054,1.0000,,,"Move materials, equipment, or supplies.",1
+move the white toy to the left move the toy to the right then move it forwards,"Move the white toy to the left, move the toy to the right then move it forwards",0.0044,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+move some objects from the blue bowl to the white spoon,Move some objects from the blue bowl to the white spoon,0.0052,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+pick up the marker in the white mug and place it on the table,Pick up the marker in the white mug and place it on the table.,0.0034,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+put the basket on top of the toaster oven,Put the basket on top of the toaster oven,0.0056,2.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+put the yellow object in the black basket,Put the yellow object in the black basket,0.0037,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+put the white box in the open drawer,Put the white box in the open drawer,0.0080,2.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+move the forks from the plate to the table,Move the forks from the plate to the table,0.0089,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+stack the two black objects on the table,Stack the two black objects on the table,0.0057,1.0000,4.A.3.a.1.f.8|4.A.3.a.1.j.4,"Stack finished items for further processing or shipment.|Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+put the glass jar in the brown box,Put the glass jar in the brown box.,0.0028,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+remove the white clothing from the laundry bag and place it on the sofa,Remove the white clothing from the laundry bag and place it on the sofa,0.0047,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+close the bottom drawer on the right,Close the bottom drawer on the right,0.0133,5.0000,,,,1
+remove the white napkin from the blue bowl,Remove the white napkin from the blue bowl.,0.0034,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the cup from the white plate,Remove the cup from the white plate,0.0039,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the yellow brick from the stack,Remove the yellow brick from the stack,0.0035,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+move potato from the plastic bag into the clear bowl,Move potato from the plastic bag into the clear bowl,0.0087,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",,1
+pick up the object from the countertop and move it to the right,Pick up the object from the countertop and move it to the right.,0.0016,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+remove the tennis ball from the clear cup and use the napkin to wipe the table then move the toy car to the right,Remove the tennis ball from the clear cup and use the napkin to wipe the table then move the toy car to the right.,0.0122,1.0000,4.A.3.a.1.c.10,Maintain clean work areas.,Clean work areas.|Clean facilities or work areas.,1
+put the left and right small boxes in the big box respectively,"Put the left and right small boxes in the big box, respectively",0.0125,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.",Package materials or products.,1
+close the cupboard,Close the cupboard,0.0789,18.0000,,,,1
+pick up the longer white container and put it in the orange plastic,Pick up the longer white container and put it in the orange plastic,0.0027,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+put the silver fork on the dishrack,Put the silver fork on the dishrack.,0.0152,2.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.",Clean tableware.,1
+turn the stove knob clockwise,Turn the stove knob clockwise,0.0047,1.0000,,,Adjust temperature controls of ovens or other heating equipment.,1
+put the blue bottle from the counter and green sponge from the sink inside the bottom cabinet close the cabinet door,"Put the blue bottle from the counter and green sponge from the sink inside the bottom cabinet, close the cabinet door",0.0102,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+move the black bowl from the left to the right side of the sink,Move the black bowl from the left to the right side of the sink,0.0041,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+erase the drawing on the whiteboard,Erase the drawing on the whiteboard,0.0150,2.0000,4.A.3.a.1.c.10,Maintain clean work areas.,Clean surfaces in preparation for work activities.,1
+remove the dishwashing liquid from the sink and place it on the right side of the countertop,Remove the dishwashing liquid from the sink and place it on the right side of the countertop,0.0030,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+put the grey remote upright then put it on the armrest of the chair,"Put the grey remote upright, then put it on the armrest of the chair",0.0068,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.",Move furniture.,1
+put the stove cover on the stove plate in the front right,Put the stove cover on the stove plate in the front right,0.0051,1.0000,4.A.3.a.2.d.1,"Install parts, assemblies, or attachments in transportation or material handling equipment.",Install machine or equipment replacement parts.,1
+align three letters in a straight line,Align three letters in a straight line,0.0084,1.0000,4.A.3.a.2.ao.4,Align parts or workpieces to ensure proper assembly.,Lay out parts to prepare for assembly.,1
+put the silver cup in the blue tape ring,Put the silver cup in the blue tape ring,0.0027,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.",Place materials into molds.,1
+take the black lid off the jar,Take the black lid off the jar,0.0027,1.0000,,,Remove parts or components from equipment.,1
+remove the blue block from the orange block top and put it on the block with an image of a green triangle,Remove the blue block from the orange block top and put it on the block with an image of a green triangle,0.0062,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+place one corner of the orange towel on the backrest of the sofa,Place one corner of the orange towel on the backrest of the sofa.,0.0044,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the green grapes from the red bowl,Remove the green grapes from the red bowl.,0.0026,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+close the top second drawer on the right,Close the top second drawer on the right,0.0024,1.0000,,,,1
+remove the shirts from the bin and put them on the table,Remove the shirts from the bin and put them on the table,0.0079,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the clear lunch box and put it on the wooden board pick up the object from the clear lunch box and put it on the table pick up the silver bowl and put it in the clear lunch box,"Pick up the clear lunch box and put it on the wooden board, pick up the object from the clear lunch box and put it on the table, pick up the silver bowl and put it in the clear lunch box",0.0049,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the object from the tool box and put it on the table,Remove the object from the tool box and put it on the table,0.0067,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+hang the striped towel and black hat on the backrest of the white chair,Hang the striped towel and black hat on the backrest of the white chair.,0.0053,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+use the white napkin to wipe the stove,Use the white napkin to wipe the stove,0.0128,1.0000,4.A.3.a.1.c.12|4.A.3.a.1.c.2,"Clean facilities or sites.|Clean food preparation areas, facilities, or equipment.",Clean equipment or facilities.|Clean work areas.,1
+pull out a paper wipe from the box,Pull out a paper wipe from the box,0.0025,1.0000,,,,1
+put the plastics in the box,Put the plastics in the box,0.0134,1.0000,,,Dispose of trash or waste materials.|Package materials or products.,1
+put the green ring around the orange rod,Put the green ring around the orange rod,0.0084,2.0000,,,"Move materials, equipment, or supplies.",1
+pick up the clothes and put them in the box,Pick up the clothes and put them in the box,0.0108,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+remove the red oven mitt from the brown box and put it on the table,Remove the red oven mitt from the brown box and put it on the table.,0.0076,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the red marker from the yellow mug place the marker back in the mug take the marker out of the mug,"Remove the red marker from the yellow mug, place the marker back in the mug, take the marker out of the mug",0.0065,1.0000,,,"Move materials, equipment, or supplies.",1
+group up the objects on the table,Group up the objects on the table,0.0116,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+flip down the left light switch,Flip down the left light switch,0.0049,2.0000,,,,1
+put the things on the table in one heap,Put the things on the table in one heap,0.0124,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+open the flip phone,Open the flip phone,0.0086,1.0000,,,,1
+put the green marker on top of the toaster oven,Put the green marker on top of the toaster oven.,0.0027,1.0000,,,"Move materials, equipment, or supplies.",1
+press down on the coffeemaker,Press down on the coffeemaker,0.0031,1.0000,,,,1
+remove the green object from the box,Remove the green object from the box,0.0061,1.0000,,,"Move materials, equipment, or supplies.",1
+take the cloth and wipe the table,Take the cloth and wipe the table,0.0079,1.0000,4.A.3.a.1.c.10|4.A.3.a.1.c.5,Maintain clean work areas.|Clean work areas.,Clean facilities or work areas.,1
+move the green toy to the left,Move the green toy to the left,0.0026,1.0000,,,"Move materials, equipment, or supplies.",1
+wipe the counter with the brown cloth,Wipe the counter with the brown cloth,0.0032,1.0000,4.A.3.a.1.c.10|4.A.3.a.1.c.5,Maintain clean work areas.|Clean work areas.,Clean facilities or work areas.,1
+put the blue marker in the black mug,Put the blue marker in the black mug,0.0088,2.0000,,,"Move materials, equipment, or supplies.",1
+use the towel to wipe on the table,Use the towel to wipe on the table,0.0040,1.0000,4.A.3.a.1.c.10|4.A.3.a.1.c.5,Maintain clean work areas.|Clean work areas.,Clean facilities or work areas.,1
+pick up the white container from the orange plastic and place it right side up on the table,Pick up the white container from the orange plastic and place it right side up on the table,0.0025,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the white object and put it in the storage object within the second shelf of the cabinet,Pick up the white object and put it in the storage object within the second shelf of the cabinet,0.0034,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+pick up the white and black ring and put it on the rings stacking stand,Pick up the white and black ring and put it on the rings stacking stand,0.0036,1.0000,4.A.3.a.1.f.8,Stack finished items for further processing or shipment.,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+use the spoon to push the corn chips into the bin,Use the spoon to push the corn chips into the bin,0.0096,1.0000,,,Dispose of trash or waste materials.|Shovel materials.,1
+close the open file,Close the open file,0.0031,1.0000,,,,1
+take the orange marker out of the white mug,Take the orange marker out of the white mug,0.0104,3.0000,,,"Move materials, equipment, or supplies.",1
+make the clear bottle stand straight and then place the clear cup next to it,"Make the clear bottle stand straight, and then place the clear cup next to it",0.0054,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+pick up the tissue then place it on the white stand,"Pick up the tissue, then place it on the white stand",0.0109,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+use the paper towel to wipe the dirt on top of the washer,Use the paper towel to wipe the dirt on top of the washer,0.0118,1.0000,4.A.3.a.1.c.10|4.A.3.a.1.c.5,Maintain clean work areas.|Clean work areas.,Perform housekeeping duties.|Clean equipment or facilities.,1
+pour the things in the bowl on the left into the bowl on the right,Pour the things in the bowl on the left into the bowl on the right,0.0404,3.0000,,,"Move materials, equipment, or supplies.",1
+remove the pen from the glass bowl,Remove the pen from the glass bowl,0.0018,1.0000,,,"Move materials, equipment, or supplies.",1
+move the towel to the right back corner,Move the towel to the right back corner,0.0014,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the can of fanta and place on the bottom drawer of the cabinet above,Pick up the can of fanta and place on the bottom drawer of the cabinet above,0.0043,1.0000,4.A.3.a.1.f.1|4.A.3.a.1.j.4,"Load shipments, belongings, or materials.|Move materials, equipment, or supplies.",Stock supplies or merchandise.|Store items.,1
+correct the bin s position,Correct the bin's position,0.0062,1.0000,,,"Move materials, equipment, or supplies.",1
+remove the blue tape from the silver bowl,Remove the blue tape from the silver bowl,0.0032,1.0000,,,"Remove worn, damaged or outdated materials from work areas.|Move materials, equipment, or supplies.",1
+put the object in the clear container,Put the object in the clear container,0.0018,1.0000,,,"Move materials, equipment, or supplies.",1
+take the red ring off the stack and put it on the table,Take the red ring off the stack and put it on the table,0.0062,2.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+take the lid off the black pot and put it on the table,Take the lid off the black pot and put it on the table,0.0072,2.0000,,,,1
+pour some of the things from the jug into the pot,Pour some of the things from the jug into the pot,0.0056,1.0000,4.A.3.a.1.g.3,Pour materials into or on designated areas.,"Move materials, equipment, or supplies.",1
+put the silver lid on the pan,Put the silver lid on the pan,0.0035,1.0000,,,,1
+pick the green cup from the drying rack and place it to the right of the sink right side up,Pick the green cup from the drying rack and place it to the right of the sink right-side-up,0.0092,1.0000,,,"Move materials, equipment, or supplies.",1
+put the furthest yellow object to the left in the red thing,Put the furthest yellow object to the left in the red thing,0.0049,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the blue toy car and turn it anticlockwise once and then slide it back and forth three times on the table,Pick up the blue toy car and turn it anticlockwise once and then slide it back and forth three times on the table,0.0079,1.0000,,,,1
+put the pair of scissors on the middle shelf,Put the pair of scissors on the middle shelf,0.0046,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+pick up the dark green ring on the table and put it in the wooden tray,Pick up the dark green ring on the table and put it in the wooden tray,0.0026,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the animal plush toy from the counter and put it on the plate,Pick up the animal plush toy from the counter and put it on the plate,0.0024,1.0000,,,"Move materials, equipment, or supplies.",1
+place the lid on the pan,Place the lid on the pan,0.0143,3.0000,,,,1
+take the lid off the bottle and put it on the board,Take the lid off the bottle and put it on the board,0.0033,1.0000,,,,1
+move the salt shaker to the right side of the table,Move the salt shaker to the right side of the table,0.0037,1.0000,,,"Move materials, equipment, or supplies.",1
+put the donut on the table,Put the donut on the table,0.0018,1.0000,,,"Move materials, equipment, or supplies.",1
+use the wooden spoon to stir the contents of the pan,Use the wooden spoon to stir the contents of the pan,0.0084,1.0000,,,,1
+pick up the pencil and put it in the cup,Pick up the pencil and put it in the cup,0.0201,2.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+pick up the blue cup from the countertop and put it into the crisper drawer pick up the orange cup and put it in the blue cup inside the crisper drawer,Pick up the blue cup from the countertop and put it into the crisper drawer pick up the orange cup and put it in the blue cup inside the crisper drawer,0.0038,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.|Stock supplies or merchandise.",1
+take the bag and hang it on the right side of the stand,Take the bag and hang it on the right side of the stand,0.0101,1.0000,,,"Move materials, equipment, or supplies.",1
+close the doors of the top kitchen cabinet to the right,Close the doors of the top kitchen cabinet to the right,0.0057,1.0000,,,,1
+pick the can out of the trash can place it in front of the trash can and close the trash can,"Pick the can out of the trash can, place it in front of the trash can and close the trash can",0.0080,1.0000,,,Dispose of trash or waste materials.,1
+pull the white cord of the ceiling fan,Pull the white cord of the ceiling fan,0.0022,1.0000,,,,1
+separate the blue toy from the green toy,Separate the blue toy from the green toy,0.0046,1.0000,,,Sort materials or products.,1
+pick up the duster then rub some scribbles off of the board,"Pick up the duster, then rub some scribbles off of the board",0.0048,1.0000,,,Maintain clean work areas.,1
+slide the towel to the right then move the peach shirt to the right,Slide the towel to the right then move the peach shirt to the right.,0.0066,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the napkin and put it inside the bin,Pick up the napkin and put it inside the bin,0.0028,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+put the tissue dispenser on the rack,Put the tissue dispenser on the rack,0.0043,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+get the purple raspberry toy from the table and place it in the white bowl,Get the purple raspberry toy from the table and place it in the white bowl,0.0020,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+turn off the switch of the toaster,Turn off the switch of the toaster,0.0226,7.0000,,,,1
+put the orange marker in the red mug,Put the orange marker in the red mug,0.0022,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+pour some dishwashing liquid in the sink,Pour some dishwashing liquid in the sink.,0.0292,3.0000,,,Mix substances or compounds needed for work activities.,1
+remove the clamp from the clear bowl and place it inside the black cup,Remove the clamp from the clear bowl and place it inside the black cup,0.0050,1.0000,,,"Move materials, equipment, or supplies.",1
+remove the lid from the pot and put it on the base top,Remove the lid from the pot and put it on the base top,0.0033,1.0000,,,,1
+remove the shirts from the basket,Remove the shirts from the basket.,0.0112,2.0000,,,"Move materials, equipment, or supplies.",1
+press a black key in the middle of the piano,Press a black key in the middle of the piano,0.0016,1.0000,,,,1
+pick the pencil and put it in the holder,Pick the pencil and put it in the holder,0.0107,1.0000,,,"Move materials, equipment, or supplies.",1
+place the blue cube in the wooden box through the lid cutting,Place the blue cube in the wooden box through the lid cutting,0.0043,1.0000,,,"Move materials, equipment, or supplies.",1
+flip the orange object over,Flip the orange object over,0.0056,1.0000,,,,1
+put a spoonful of the things in the red bowl into the mug,Put a spoonful of the things in the red bowl into the mug,0.0075,1.0000,,,"Move materials, equipment, or supplies.",1
+put the rubik s cube in the storage box then switch the desk lamp off and on,Put the Rubik's cube in the storage box then switch the desk lamp off and on,0.0169,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+put the white lid on the storage container then push the button on the lid,Put the white lid on the storage container then push the button on the lid,0.0074,1.0000,,,"Move materials, equipment, or supplies.",1
+put the blue towel on the stove,Put the blue towel on the stove,0.0064,1.0000,,,"Move materials, equipment, or supplies.",1
+put the square at the front of the table in the box,Put the square at the front of the table in the box.,0.0029,1.0000,,,"Move materials, equipment, or supplies.",1
+pour contents from the bottle onto the bread,Pour contents from the bottle onto the bread,0.0100,1.0000,,,Pour materials into or on designated areas.,1
+pick the pen up from the table and place it in the mug,Pick the pen up from the table and place it in the mug,0.0052,1.0000,,,"Move materials, equipment, or supplies.",1
+pick the watermelon plush toy on the side of the sink and put it in the box,Pick the watermelon plush toy on the side of the sink and put it in the box,0.0028,1.0000,,,"Move materials, equipment, or supplies.",1
+take the blue block out of the white bowl and put it in the shape box,Take the blue block out of the white bowl and put it in the shape box,0.0041,1.0000,,,"Move materials, equipment, or supplies.",1
+press the button on the right of the top of the oven,Press the button on the right of the top of the oven,0.0067,1.0000,,,,1
+remove the two t shirts and yellow towel from the backrest and put them on the brown box,Remove the two t-shirts and yellow towel from the backrest and put them on the brown box,0.0089,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take the pen from the yellow cup and place it on the table,Take the pen from the yellow cup and place it on the table,0.0046,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the glass bottle on the rack in an upright position,Put the glass bottle on the rack in an upright position,0.0037,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+place the lid on top of the pot,Place the lid on top of the pot,0.0035,1.0000,,,Arrange food for serving.|Arrange items for use or display.,1
+take the spoon and use it to stir the contents in the orange bowl then place the spoon on the table,Take the spoon and use it to stir the contents in the orange bowl then place the spoon on the table,0.0122,1.0000,4.A.3.a.1.a.3,Mix ingredients.,Mix substances or compounds needed for work activities.|Prepare foods or meals.,1
+pick one candy on the table and put it in the basket,Pick one candy on the table and put it in the basket,0.0030,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+move the soda can slightly to the left,Move the soda can slightly to the left,0.0029,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the spoon from the table and put it in the blue plate,Pick up the spoon from the table and put it in the blue plate.,0.0069,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take the white lid off of the table and place it on the clear bowl then push down then knob on the lid,Take the white lid off of the table and place it on the clear bowl then push down then knob on the lid,0.0063,1.0000,,,Arrange food for serving.|Arrange items for use or display.,1
+put the blue toy car on the bottom wooden chip pick up the wooden chip with a car on it and put it on the other chip on top,"Put the blue toy car on the bottom wooden chip, pick up the wooden chip with a car on it and put it on the other chip on top",0.0042,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+open the lid on the cup,Open the lid on the cup,0.0024,1.0000,,,,1
+put the green bottle in the black bag then hang the bag on the third hook from the left,Put the green bottle in the black bag then hang the bag on the third hook from the left.,0.0088,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the purple pen in the blue cup,Put the purple pen in the blue cup.,0.0070,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the blades inside the food processor chamber place the grey lid on top of the chamber,"Put the blades inside the food processor chamber, place the grey lid on top of the chamber",0.0059,1.0000,,,Arrange food for serving.|Arrange items for use or display.,1
+move the plush bear toy to the left corner,Move the plush bear toy to the left corner,0.0037,1.0000,,,,0
+move the tap nozzle from right to left,Move the tap nozzle from right to left,0.0069,1.0000,,,,0
+use the spoon on the table to scoop some of the contents in the red bowl into the clear jug then put the spoon in the red bowl,Use the spoon on the table to scoop some of the contents in the red bowl into the clear jug then put the spoon in the red bowl,0.0066,1.0000,,,,0
+twist the second knob from the left of the stove,Twist the second knob from the left of the stove.,0.0040,1.0000,,,,0
+move some contents from the bowl to the left bowl,Move some contents from the bowl to the left bowl,0.0100,1.0000,,,,0
+tie a knot using the white chord,Tie a knot using the white chord,0.0100,1.0000,,,,0
+pick up the silver utensil scoop some of the substance from the yellow bowl and pour it into the blue bowl put the silver utensil back on the yellow bowl and table,"Pick up the silver utensil, scoop some of the substance from the yellow bowl and pour it into the blue bowl, put the silver utensil back on the yellow bowl and table",0.0086,1.0000,,,,0
+straighten up the duvet on the right,Straighten up the duvet on the right,0.0039,1.0000,,,,0
+put the blue and white item directly on the table,Put the blue and white item directly on the table,0.0034,1.0000,,,,0
+place the pair of scissors inside the yellow mug,Place the pair of scissors inside the yellow mug,0.0043,1.0000,,,,0
+use a napkin to wipe the table top,Use a napkin to wipe the table top,0.0052,1.0000,,,,0
+remove the fleece from the table and put on the blue chair,Remove the fleece from the table and put on the blue chair,0.0039,1.0000,,,,0
+stack the two square plush toys on the right together,Stack the two square plush toys on the right together,0.0056,1.0000,,,,0
+take the spatula out of the drawer,Take the spatula out of the drawer,0.0058,1.0000,,,,0
+use the silver spoon to place soap from the box in the blue measuring cup on the right,Use the silver spoon to place soap from the box in the blue measuring cup on the right.,0.0105,1.0000,,,,0
+put the peach plush toy on top of the shelf,Put the peach plush toy on top of the shelf,0.0020,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+remove the orange pots from the drawer and put them on the counter,Remove the orange pots from the drawer and put them on the counter,0.0075,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the orange measuring cup and stack it on top of the light green block,Remove the orange measuring cup and stack it on top of the light green block,0.0051,1.0000,,,"Stack finished items for further processing or shipment.|Move materials, equipment, or supplies.",1
+press the key directly above the number six key on the keyboard,Press the key directly above the number six key on the keyboard,0.0038,1.0000,,,,1
+pick up the rectangle block from the table and put it on top of the tower toy blocks,Pick up the rectangle block from the table and put it on top of the tower toy blocks,0.0051,1.0000,,,"Stack finished items for further processing or shipment.|Move materials, equipment, or supplies.",1
+pick up the wooden spoon and place it on the empty clear bowl,Pick up the wooden spoon and place it on the empty clear bowl,0.0030,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+remove the fleece from the backrest of the chair,Remove the fleece from the backrest of the chair,0.0049,1.0000,,,"Remove worn, damaged or outdated materials from work areas.|Move materials, equipment, or supplies.",1
+place the red green blue and yellow building blocks inside the black bowl,"Place the red, green, blue and yellow building blocks inside the black bowl",0.0080,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+place the bottle on the stover,Place the bottle on the stover,0.0071,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+remove the wrench from the yellow mug and put it on the left side of the table,Remove the wrench from the yellow mug and put it on the left side of the table,0.0037,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the soap bottle and place it on the kitchen counter,Pick up the soap bottle and place it on the kitchen counter,0.0038,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+put the marker inside the yellow bowl,Put the marker inside the yellow bowl,0.0027,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+place the marker inside the grey bowl,Place the marker inside the grey bowl,0.0177,5.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+remove the tube from the orange bowl,Remove the tube from the orange bowl,0.0051,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pour the content from the orange cup into the bowl,Pour the content from the orange cup into the bowl,0.0036,1.0000,4.A.3.a.1.g.3,Pour materials into or on designated areas.,Mix ingredients.,1
+stack the wooden objects on the desk,Stack the wooden objects on the desk,0.0028,1.0000,4.A.3.a.1.f.8,Stack finished items for further processing or shipment.,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+put the green block from the white bowl on the white plate,Put the green block from the white bowl on the white plate.,0.0029,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+use the duster to erase the white board,Use the duster to erase the white board,0.0091,1.0000,,,Clean work areas.|Maintain clean work areas.,1
+remove the green cylindrical block from the top of the yellow block and put it on the table,Remove the green cylindrical block from the top of the yellow block and put it on the table.,0.0035,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+move the umbrella farther from you,Move the umbrella farther from you,0.0084,1.0000,,,"Move materials, equipment, or supplies.|Move products, materials, or equipment between work areas.",1
+fold the cloth into a triangular shape,Fold the cloth into a triangular shape,0.0093,1.0000,,,,1
+hang the snapback on the coat rack,Hang the snapback on the coat rack,0.0072,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+move the teddy bear forward,Move the teddy bear forward,0.0025,1.0000,,,"Move materials, equipment, or supplies.|Move products, materials, or equipment between work areas.",1
+move the white bottle to the right side of the table,Move the white bottle to the right side of the table,0.0038,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the orange can on the bottom shelf above the sink,Put the orange can on the bottom shelf above the sink.,0.0059,1.0000,,,Stock supplies or merchandise.|Store supplies or goods in kitchens or storage areas.,1
+press the center button on the remote,Press the center button on the remote,0.0030,1.0000,,,,1
+put the pair of glasses in the basket,Put the pair of glasses in the basket,0.0021,1.0000,,,"Move materials, equipment, or supplies.",1
+pick a paper towel on the counter and use it to wipe the bowl on the left,Pick a paper towel on the counter and use it to wipe the bowl on the left,0.0089,1.0000,,,"Clean food preparation areas, facilities, or equipment.|Clean work areas.",1
+pick up the towel and clean the plate,Pick up the towel and clean the plate,0.0114,2.0000,,,"Clean food preparation areas, facilities, or equipment.|Clean work areas.",1
+pick up the silver cup from the clear cup and put it on the table,Pick up the silver cup from the clear cup and put it on the table,0.0037,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the green towel the pink shirt and the peach shirt on the backrest of the chair respectively,"Put the green towel, the pink shirt and the peach shirt on the backrest of the chair respectively",0.0136,1.0000,4.A.3.a.2.h.5,Arrange items for use or display.,"Move materials, equipment, or supplies.|Move furniture.",1
+move the snack,Move the snack,0.0022,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+press the stapler and turn off the first switch on the right,Press the stapler and turn off the first switch on the right,0.0046,1.0000,,,,1
+put the green object on the stove into the pot that is in the sink,Put the green object on the stove into the pot that is in the sink,0.0038,1.0000,,,"Move materials, equipment, or supplies.|Prepare foods for cooking or serving.",1
+remove the yellow block from the blue bowl and put it in the silver pot,Remove the yellow block from the blue bowl and put it in the silver pot,0.0031,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take one bottle from the tray and place it on the counter,Take one bottle from the tray and place it on the counter,0.0029,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the floral plate on the plates rack,Put the floral plate on the plates rack,0.0057,1.0000,4.A.3.a.2.h.5,Arrange items for use or display.,"Move materials, equipment, or supplies.|Stock products or parts.",1
+put the charging cable in circle form,Put the charging cable in circle form.,0.0089,1.0000,,,,1
+put the marker inside the mug cup take it out and put it back,"Put the marker inside the mug cup,take it out and put it back",0.0080,1.0000,,,"Move materials, equipment, or supplies.",1
+remove the spray bottle from the sink,Remove the spray bottle from the sink.,0.0051,1.0000,,,"Move materials, equipment, or supplies.",1
+put the brown object in the drawer then put in the white bowl then put the knife in the drawer,"Put the brown object in the drawer, then put in the white bowl, then put the knife in the drawer",0.0195,1.0000,,,"Move materials, equipment, or supplies.",1
+pick the marker and put it inside the mug,Pick the marker and put it inside the mug,0.0047,1.0000,,,"Move materials, equipment, or supplies.",1
+close the curtain fully,Close the curtain fully,0.0031,1.0000,,,,1
+remove the sauce bottle from the box and put it on the table,Remove the sauce bottle from the box and put it on the table.,0.0036,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+open the microwave door on the left,Open the microwave door on the left,0.0028,1.0000,,,,1
+pick up the object from the orange cup and put it in the silver pot,Pick up the object from the orange cup and put it in the silver pot,0.0025,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+pick up the white remote and move it to the right side of the cable on the brown surface,Pick up the white remote and move it to the right side of the cable on the brown surface,0.0039,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+close the black kettle lid fully,Close the black kettle lid fully,0.0032,1.0000,,,,1
+put the lunch pack in the transparent bowl,Put the lunch pack in the transparent bowl,0.0036,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+pick up the cup and put it on the left side of the counter,Pick up the cup and put it on the left side of the counter,0.0037,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+remove the green can from the bowl,Remove the green can from the bowl.,0.0084,2.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+click a key on the keyboard,Click a key on the keyboard,0.0033,1.0000,,,,1
+put the remote on the right armrest,Put the remote on the right armrest,0.0174,2.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+put the small packet inside the mug,Put the small packet inside the mug,0.0030,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+use the spoon to stir the contents in the bowl then put the spoon back in the cup,"Use the spoon to stir the contents in the bowl, then put the spoon back in the cup",0.0133,1.0000,4.A.3.a.1.a.3|4.A.3.a.1.a.4,Mix ingredients.|Mix substances or compounds needed for work activities.,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take the banana and put it on the table,Take the banana and put it on the table,0.0038,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+use the green marker to draw a smiley face on the board then put it back in the bowl,Use the green marker to draw a smiley face on the board then put it back in the bowl,0.0116,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the green toy inside the green bowl,Put the green toy inside the green bowl,0.0041,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+remove the jersey from the top of the bottle,Remove the jersey from the top of the bottle,0.0062,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+move the white and orange tube from the left to the right side of the counter,Move the white and orange tube from the left to the right side of the counter,0.0035,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.","Load shipments, belongings, or materials.|Unload materials or equipment.",1
+put the lid on the glass bowl,Put the lid on the glass bowl,0.0093,2.0000,,,,1
+use the napkin to wipe the white plate then place the napkin back,Use the napkin to wipe the white plate then place the napkin back,0.0073,1.0000,,,Perform housekeeping duties.|Clean work areas.,1
+close the top left cupboard drawer above the refrigerator,Close the top left cupboard drawer above the refrigerator,0.0094,1.0000,,,,1
+put the block into the black bowl,Put the block into the black bowl.,0.0028,1.0000,,,"Move materials, equipment, or supplies.",1
+remove the red lid from the jug,Remove the red lid from the jug.,0.0099,2.0000,,,,1
+remove the coaster from the wooden bowl,Remove the coaster from the wooden bowl,0.0078,1.0000,,,,1
+get the marker from the yellow cup and place it on the table,Get the marker from the yellow cup and place it on the table,0.0111,2.0000,,,"Move materials, equipment, or supplies.",1
+push the handle on the left tap to the right,Push the handle on the left tap to the right,0.0051,1.0000,,,,1
+put the paper towel roll in the pot then remove it from the pot,Put the paper towel roll in the pot then remove it from the pot.,0.0089,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the green block from the countertop and put it in the wooden bowl on the right,Pick up the green block from the countertop and put it in the wooden bowl on the right,0.0033,1.0000,,,"Move materials, equipment, or supplies.",1
+move the purple plushie closer to the black plate,Move the purple plushie closer to the black plate,0.0039,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the pink cup and put it on the right side of the chest of drawers surface,Pick up the pink cup and put it on the right side of the chest of drawers surface,0.0045,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the hat from the door and put it on top of the brown chest of drawers,Pick up the hat from the door and put it on top of the brown chest of drawers,0.0065,1.0000,,,"Move materials, equipment, or supplies.",1
+pick up the clear lunch box without a lid and move it to the left side of the kitchen counter,Pick up the clear lunch box without a lid and move it to the left side of the kitchen counter,0.0023,1.0000,,,"Move materials, equipment, or supplies.",1
+put the yellow and red objects in the laundry basket,Put the yellow and red objects in the laundry basket,0.0020,1.0000,,,Sort materials or objects for processing or transport.|Dispose of trash or waste materials.,1
+close the door on the right,Close the door on the right,0.0135,3.0000,,,,1
+pick up the orange and yellow objects and put them in the cups,Pick up the orange and yellow objects and put them in the cups,0.0279,2.0000,,,"Move materials, equipment, or supplies.|Package materials or products.",1
+remove an orange object from the drawer and put it on the grey tray,Remove an orange object from the drawer and put it on the grey tray,0.0030,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the black mug on the orange pillow,Put the black mug on the orange pillow,0.0091,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick the marker from the chair and put it on the chair,Pick the marker from the chair and put it on the chair,0.0029,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+turn the top dial on the oven to the right twice,Turn the top dial on the oven to the right twice,0.0036,1.0000,,,Adjust equipment to ensure optimal performance.,1
+put the orange object in the pan,Put the orange object in the pan,0.0126,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+move the white doll backwards,Move the white doll backwards,0.0047,2.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the yellow pepper out of the pan,Remove the yellow pepper out of the pan,0.0031,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the green cylinder and put it onto the plate,Pick up the green cylinder and put it onto the plate,0.0044,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the blue cup on the counter,Put the blue cup on the counter,0.0089,2.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the bottles and the red plushy on the table onto the plate,Put the bottles and the red plushy on the table onto the plate,0.0189,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take the green block off of the tray,Take the green block off of the tray,0.0118,3.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+remove the rope from the curved board,Remove the rope from the curved board,0.0050,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+use the napkin to wipe the shoes on the right,Use the napkin to wipe the shoes on the right,0.0059,1.0000,,,Maintain clean work areas.|Perform housekeeping duties.,1
+hang the light blue object on the stand,Hang the light-blue object on the stand,0.0052,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+pick the towel from the table and put it in the black object,Pick the towel from the table and put it in the black object,0.0106,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+remove the bowl from the sink and put it on the right side of the counter,Remove the bowl from the sink and put it on the right side of the counter,0.0041,1.0000,,,"Clean equipment or facilities.|Move materials, equipment, or supplies.",1
+put the black spatula in the silver tin on the right with utensils in it,Put the black spatula in the silver tin on the right with utensils in it,0.0040,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+remove the blue cup from the pink cup and put it on the table,Remove the blue cup from the pink cup and put it on the table,0.0065,2.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+pick up the topmost block and put it on the table,Pick up the topmost block and put it on the table,0.0036,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the plush toy and the clothing into the basket,Put the plush toy and the clothing into the basket,0.0037,1.0000,,,"Dispose of trash or waste materials.|Move materials, equipment, or supplies.",1
+move the small glass object from the right side of the table to the bottom left corner,Move the small glass object from the right side of the table to the bottom left  corner,0.0030,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+put the orange bottle on the plate to the right,Put the orange bottle on the plate to the right,0.0039,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+move the dishing spoon from the pot to the table to the pot then to the table,"Move the dishing spoon from the pot to the table, to the pot, then to the table",0.0121,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+unfold the grey piece of material on the left,Unfold the grey piece of material on the left,0.0046,1.0000,,,Prepare fabrics or materials for processing or production.,1
+put the yellow plushie in the white bowl,Put the yellow plushie in the white bowl,0.0081,1.0000,,,"Move materials, equipment, or supplies.|Arrange items for use or display.",1
+remove the marker from the plastic cup and put it on the table,Remove the marker from the plastic cup and put it on the table,0.0038,1.0000,,,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",1
+take the orange sharpie out of the box and put it on the shelf,Take the orange sharpie out of the box and put it on the shelf,0.0034,1.0000,,,"Move materials, equipment, or supplies.|Stock supplies or merchandise.",1
+fold the towel on the left into a triangle,Fold the towel on the left into a triangle.,0.0041,1.0000,,,Prepare fabrics or materials for processing or production.,1
+transfer the scoop from the drawer to the counter,Transfer the scoop from the drawer to the counter,0.0038,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",Store supplies or goods in kitchens or storage areas.,1
+close the left side door of the middle cabinet,Close the left side door of the middle cabinet,0.0022,1.0000,,,,1
+move the eyeglass case to the left,Move the eyeglass case to the left,0.0051,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+move the belt to the armrest of the brown couch,Move the belt to the armrest of the brown couch,0.0030,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+move the orange ball closer to you,Move the orange ball closer to you,0.0025,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+pick up the stacked cups from the pink bowl and put them on top of the chest of drawers,Pick up the stacked cups from the pink bowl and put them on top of the chest of drawers,0.0020,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.|Stock supplies or merchandise.",1
+remove the bottle from the top right part of the segment tray and put it on the table,Remove the bottle from the top right part of the segment tray and put it on the table,0.0025,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",Stock supplies or merchandise.,1
+replace the first tile in the sequence with a new one and then push the last two tiles to the right,"Replace the first tile in the sequence with a new one, and then push the last two tiles to the right",0.0117,1.0000,,,"Move materials, equipment, or supplies.",1
+move the mouse forward,Move the mouse forward,0.0050,1.0000,,,"Move materials, equipment, or supplies.",1
+shift the rolling pin to the right and then to the left continuously,Shift the rolling pin to the right and then to the left continuously,0.0044,1.0000,,,"Move materials, equipment, or supplies.",1
+put the white spoon upright,Put the white spoon upright,0.0045,1.0000,,,"Move materials, equipment, or supplies.",1
+put the black object on the cup,Put the black object on the cup,0.0039,1.0000,,,"Move materials, equipment, or supplies.",1
+remove the plastic spoon from the mug,Remove the plastic spoon from the mug,0.0036,1.0000,,,"Move materials, equipment, or supplies.",1
+move the red cup to the front of the counter,Move the red cup to the front of the counter,0.0059,1.0000,4.A.3.a.1.j.11|4.A.3.a.1.j.4,"Move products, materials, or equipment between work areas.|Move materials, equipment, or supplies.",Store supplies or goods in kitchens or storage areas.,1
+put the blue cloth on the armrest of the brown couch,Put the blue cloth on the armrest of the brown couch,0.0046,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+move the white cup backwards,Move the white cup backwards,0.0057,2.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+pour the contents from the left white bowl to the right white bowl,Pour the contents from the left white bowl to the right white bowl,0.0097,1.0000,4.A.3.a.1.g.3,Pour materials into or on designated areas.,Place materials into molds.,1
+press a button on the remote,Press a button on the remote,0.1146,39.0000,,,,1
+pour the contents of the silver spoon into the small lunchbox,Pour the contents of the silver spoon into the small lunchbox,0.0063,1.0000,4.A.3.a.1.g.3,Pour materials into or on designated areas.,Place materials into molds.,1
+uncover the small black pot,Uncover the small black pot,0.0051,1.0000,,,,1
+move a bottle from the bottom rack to the counter,Move a bottle from the bottom rack to the counter,0.0089,1.0000,4.A.3.a.1.j.11,"Move products, materials, or equipment between work areas.","Move materials, equipment, or supplies.",1
+fold the blue cloth in half,Fold the blue cloth in half,0.0220,4.0000,,,,1
+put the screwdriver on the whiteboard,Put the screwdriver on the whiteboard,0.0033,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+put the cups on the counter,Put the cups on the counter,0.0066,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+place the white napkins on the blue placemat,Place the white napkins on the blue placemat,0.0221,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+remove the plastic cups from the plate and put them on the table,Remove the plastic cups from the plate and put them on the table,0.0053,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+turn the knob on the door,Turn the knob on the door,0.0047,1.0000,,,,1
+put the black bag and the orange towel on the back rest of the chair,Put the black bag and the orange towel on the back rest of the chair,0.0088,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+push the grey pot backwards,Push the grey pot backwards,0.0021,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1
+pick up any orange object from the wood and put it on the table,Pick up any orange object from the wood and put it on the table,0.0039,1.0000,4.A.3.a.1.j.4,"Move materials, equipment, or supplies.","Move products, materials, or equipment between work areas.",1

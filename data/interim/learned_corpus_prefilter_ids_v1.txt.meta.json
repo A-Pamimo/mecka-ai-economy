@@ -1,0 +1,10 @@
+{
+ "output": "data/interim/learned_corpus_prefilter_ids_v1.txt",
+ "rows": 6946,
+ "sha256": "74f9e39d419033de348c8927cd9d1dac5e752c1217d8da8c531876eb34fad589",
+ "input": "data/grok_checks/T-006/phrase_A_task_examples_broad_matching_ids_announcement_window.txt",
+ "input_sha256": "7610f33b35ea8c4f012aa8984bc03f649bebfa9123badb4fda9d0d8d80ca4411",
+ "input_rows": 7251,
+ "code": "src/build_learned_corpus_ids.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5"
+}

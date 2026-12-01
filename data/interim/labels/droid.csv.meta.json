@@ -1,0 +1,11 @@
+{
+ "output": "data/interim/labels/droid.csv",
+ "rows": 48485,
+ "sha256": "0731dfe5a8e9cf8a3f3a13950eda73ace7a0506c47f9542204f453fcdbdb377a",
+ "code": "src/s4_labels.py",
+ "built_on_commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "inputs": {
+  "data/raw/droid/2026-11-29/episodes.jsonl": "410a90ae3dae52d3a1b88e4054a4e81764b67cfa27453a991834c89dd3a245a9",
+  "data/raw/droid/2026-11-29/info.json": "055ede1e3f537b1a8e76209afed4273639f2bec1d4e3dcc9474b1e860db02225"
+ }
+}

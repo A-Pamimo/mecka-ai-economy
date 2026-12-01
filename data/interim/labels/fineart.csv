@@ -1,0 +1,152 @@
+dataset,layer,label,label_raw_example,hours,episodes
+fineart,robot,apply microfiber cloth,Apply microfiber cloth,16.9696,241.0000
+fineart,robot,arrange a breakfast setting,Arrange a breakfast setting,10.8896,369.0000
+fineart,robot,build produce basket,Build produce basket,19.0847,476.0000
+fineart,robot,clean tablet,Clean tablet,0.1245,1.0000
+fineart,robot,coil cords,Coil cords,16.1799,190.0000
+fineart,robot,coiling cords,Coiling cords,1.6503,5.0000
+fineart,robot,fold kitchen towel into neat rectangle,Fold kitchen towel into neat rectangle,1.0673,4.0000
+fineart,robot,fold laundry,Fold laundry,7.5777,59.0000
+fineart,robot,fold laundry from bin,Fold Laundry from Bin,10.8888,68.0000
+fineart,robot,fold microfiber towels,Fold microfiber towels,39.6903,461.0000
+fineart,robot,fold towel,Fold towel,14.9538,160.0000
+fineart,robot,hang clothes,Hang clothes,1.9151,15.0000
+fineart,robot,hang tools onto peg board,Hang tools onto peg board,10.1637,129.0000
+fineart,robot,insert battery,Insert battery,5.4932,28.0000
+fineart,robot,insert usb,Insert USB,8.1321,132.0000
+fineart,robot,nest bowls inside each other,Nest bowls inside each other,6.7514,298.0000
+fineart,robot,nest bowls inside each other by size order,Nest bowls inside each other by size order,0.5251,32.0000
+fineart,robot,nest measuring cups in basket,Nest measuring cups in basket,14.5028,406.0000
+fineart,robot,organize cables in duct,Organize cables in duct,0.0451,1.0000
+fineart,robot,organize candy in baskets,Organize candy in baskets,2.7814,39.0000
+fineart,robot,organize office supplies on shelf,Organize office supplies on shelf,0.1465,2.0000
+fineart,robot,organize paper,Organize paper,10.8880,67.0000
+fineart,robot,pack items into zip bag,Pack items into zip bag,0.1508,2.0000
+fineart,robot,pack medical supplies into shirt,Pack medical supplies into shirt,0.0270,1.0000
+fineart,robot,pack school essentials,Pack school essentials,9.2036,285.0000
+fineart,robot,pick and place cans onto a shelf,Pick and place cans onto a shelf,15.4218,481.0000
+fineart,robot,pick and place caps into container,Pick and place caps into container,0.4347,23.0000
+fineart,robot,pick and place flowers into a vace then onto a shelf,Pick and place flowers into a vace then onto a shelf,8.8643,186.0000
+fineart,robot,pick and place granola bars by type,Pick and place Granola Bars by type,18.1363,556.0000
+fineart,robot,pick and place items into bin,Pick and place items into bin,15.6154,544.0000
+fineart,robot,pick and place medicine bottles into bin by pill shape circle oval,"Pick and place medicine bottles into bin by pill shape (circle, oval)",10.0426,335.0000
+fineart,robot,pick and place medicine bottles onto shelf by color,Pick and place medicine bottles onto shelf by color,32.6161,658.0000
+fineart,robot,pick and place office supplies into organizer,Pick and place office supplies into organizer,19.6407,426.0000
+fineart,robot,pick and place pill bottles into a basket,Pick and place pill bottles into a basket,10.6126,433.0000
+fineart,robot,pick and place plate cup fork spoon on tray,Pick and place plate/cup/fork/spoon on tray,21.9456,1114.0000
+fineart,robot,pick and place rubber bands into bin,Pick and place rubber bands into bin,8.8520,203.0000
+fineart,robot,pick and place slides into bin,Pick and place slides into bin,10.3963,332.0000
+fineart,robot,pick and place slides into the shelf,Pick and place slides into the shelf,29.9372,951.0000
+fineart,robot,pick and place slippers onto the shelf,Pick and place slippers onto the shelf,0.1767,7.0000
+fineart,robot,pick and place stapler stapler remover tape,"Pick and place Stapler, Stapler remover, tape",15.4618,415.0000
+fineart,robot,pick and place stevia truvia into bins,Pick and place Stevia / Truvia into bins,9.2431,343.0000
+fineart,robot,pick and place trash into bin,Pick and place trash into bin,0.1175,2.0000
+fineart,robot,pick and place usb c cables,Pick and place USB-C Cables,9.3001,476.0000
+fineart,robot,pick and placing produce into tupperware,Pick and placing Produce into tupperware,36.3096,1020.0000
+fineart,robot,pick place candle stick holders,Pick & Place candle stick holders,28.9712,897.0000
+fineart,robot,pick place cloths,Pick & Place Cloths,4.4833,143.0000
+fineart,robot,pick place dice,Pick & Place Dice,6.5672,128.0000
+fineart,robot,pick place donuts,Pick & Place donuts,9.3740,402.0000
+fineart,robot,pick place first aid supplies,Pick & Place First Aid Supplies,13.5144,138.0000
+fineart,robot,pick place food coloring,Pick & Place food coloring,20.1854,435.0000
+fineart,robot,pick place food item,Pick & Place Food Item,19.6349,286.0000
+fineart,robot,pick place fruit,Pick & Place Fruit,13.1289,209.0000
+fineart,robot,pick place garden tools in gardening bag,Pick & Place Garden tools in Gardening bag,10.8929,294.0000
+fineart,robot,pick place hat,Pick & Place hat,28.3161,1112.0000
+fineart,robot,pick place jewel cases by type,Pick & place jewel cases by type,4.7857,128.0000
+fineart,robot,pick place kitchen items,Pick & Place Kitchen Items,22.8169,426.0000
+fineart,robot,pick place kitchen sink supplies,Pick & Place Kitchen Sink Supplies,6.4253,134.0000
+fineart,robot,pick place makeup brushes,Pick & Place Makeup Brushes,0.7830,26.0000
+fineart,robot,pick place makeup supplies,Pick & Place Makeup Supplies,1.0021,25.0000
+fineart,robot,pick place markers,Pick & Place Markers,12.8286,226.0000
+fineart,robot,pick place medical supplies in basket bin,Pick & place medical supplies in basket/bin,8.3785,313.0000
+fineart,robot,pick place medicine items,Pick & Place Medicine items,2.0722,64.0000
+fineart,robot,pick place mini bowls,Pick & Place Mini bowls,12.8479,411.0000
+fineart,robot,pick place mini shaped plates,Pick & Place Mini shaped plates,14.2356,278.0000
+fineart,robot,pick place nail polish,Pick & Place Nail Polish,1.2593,35.0000
+fineart,robot,pick place office desk supplies,Pick & Place Office Desk Supplies,22.8034,344.0000
+fineart,robot,pick place office items,Pick & Place Office items,27.0111,610.0000
+fineart,robot,pick place paint supplies,Pick & Place Paint Supplies,25.0131,361.0000
+fineart,robot,pick place school supplies,Pick & Place School Supplies,6.2461,158.0000
+fineart,robot,pick place school supplies into a supply box,Pick & place school supplies into a supply box,12.6203,355.0000
+fineart,robot,pick place silicon tubes sealant and lysol wipes,"Pick & place silicon tubes, Sealant and Lysol wipes",1.4218,49.0000
+fineart,robot,pick place sports items,Pick & Place Sports Items,0.6978,11.0000
+fineart,robot,pick place tea,Pick & Place Tea,20.4840,317.0000
+fineart,robot,pick place toothbrushes,Pick & Place Toothbrushes,11.6518,123.0000
+fineart,robot,pick place toothbrushing station,Pick & Place toothbrushing station,22.6027,461.0000
+fineart,robot,pick place toys,Pick & Place Toys,10.7787,156.0000
+fineart,robot,pick place travel size toiletries,Pick & Place Travel size toiletries,23.3348,608.0000
+fineart,robot,pick place usb port,Pick & Place USB Port,12.6606,427.0000
+fineart,robot,pick place utensil,Pick & Place Utensil,6.0150,293.0000
+fineart,robot,place and stack bowls onto a shelf,Place and stack bowls onto a shelf,23.3685,1323.0000
+fineart,robot,place and stack plates onto a shelf,Place and stack plates onto a shelf,17.1981,719.0000
+fineart,robot,place canned beverage on shelf,Place canned beverage on shelf,36.9499,602.0000
+fineart,robot,place coffee mugs,Place coffee mugs,12.2178,390.0000
+fineart,robot,place trash remove bag and relplace,place trash/remove bag and relplace,6.4349,90.0000
+fineart,robot,plug in charger,Plug in charger,0.1026,2.0000
+fineart,robot,plug in charger adapters,Plug in charger adapters,0.0716,1.0000
+fineart,robot,plug in charger cables,Plug in charger cables,0.9273,14.0000
+fineart,robot,prefit tool cases,prefit tool cases,4.7575,40.0000
+fineart,robot,put items in baskets containers,Put items in baskets/containers,5.8964,171.0000
+fineart,robot,roll bandage,Roll bandage,15.9738,214.0000
+fineart,robot,roll microfiber towels into tight uniform cylinder then place into a basket,"Roll microfiber towels into tight, uniform cylinder then place into a basket",10.5694,146.0000
+fineart,robot,roll napkin,Roll napkin,0.3307,6.0000
+fineart,robot,roll towel,Roll towel,10.2062,212.0000
+fineart,robot,roll towel into tight uniform cylinder,"Roll towel into tight, uniform cylinder",2.8247,57.0000
+fineart,robot,screw lightbulb,Screw lightbulb,15.1514,349.0000
+fineart,robot,set table place,Set table place,29.1023,394.0000
+fineart,robot,set up tray,Set up tray,13.8058,411.0000
+fineart,robot,shelf spices,Shelf spices,12.3390,250.0000
+fineart,robot,sort adapters and digital timers,Sort adapters and digital timers,0.1436,3.0000
+fineart,robot,sort batteries,Sort batteries,20.4563,427.0000
+fineart,robot,sort blocks,Sort blocks,15.1267,260.0000
+fineart,robot,sort blocks by size,Sort blocks by size,16.5757,278.0000
+fineart,robot,sort cables,Sort cables,0.1976,4.0000
+fineart,robot,sort cables into bins,Sort cables into bins,0.0772,2.0000
+fineart,robot,sort candy,Sort candy,18.0329,269.0000
+fineart,robot,sort candy by brand put in halloween buckets,"Sort candy by brand, put in halloween buckets",5.2998,119.0000
+fineart,robot,sort caps,Sort caps,0.0362,1.0000
+fineart,robot,sort charging adapters and watches,Sort charging adapters and watches,0.0431,1.0000
+fineart,robot,sort clothes,Sort clothes,15.3110,513.0000
+fineart,robot,sort crayons,Sort crayons,16.5169,227.0000
+fineart,robot,sort crayons erasers pens pencils in bins,Sort crayons/erasers/pens/pencils in bins,9.7457,186.0000
+fineart,robot,sort dishes,Sort dishes,11.2955,272.0000
+fineart,robot,sort flowers into vase by color,Sort flowers into vase by color,41.9096,1160.0000
+fineart,robot,sort game pieces by color,Sort game pieces by color,0.0545,1.0000
+fineart,robot,sort halloween decoration,Sort Halloween decoration,17.0082,213.0000
+fineart,robot,sort hdmi cables,Sort HDMI cables,0.9046,41.0000
+fineart,robot,sort items,Sort items,0.7416,23.0000
+fineart,robot,sort items unsort items,Sort Items/Unsort Items,0.8030,3.0000
+fineart,robot,sort maruchan noodles,Sort Maruchan noodles,23.9962,541.0000
+fineart,robot,sort microfiber towel by color place in baskets,Sort microfiber towel by color & place in baskets,12.3663,383.0000
+fineart,robot,sort pens pencils,Sort pens & pencils,4.8310,126.0000
+fineart,robot,sort place blocks by color,Sort & place blocks by color,22.8968,683.0000
+fineart,robot,sort popcorn bags into baskets,Sort popcorn bags into baskets,9.4628,342.0000
+fineart,robot,sort produce into baskets,Sort produce into baskets,22.5568,631.0000
+fineart,robot,sort rubber bands,Sort rubber bands,7.9962,75.0000
+fineart,robot,sort rubber bands into baskets,Sort rubber bands into baskets,9.9805,144.0000
+fineart,robot,sort silicone sealant tubes,Sort silicone sealant tubes,0.0883,3.0000
+fineart,robot,sort silverware,Sort silverware,15.1744,219.0000
+fineart,robot,sort silverware by color type,Sort silverware by color (type),31.0414,632.0000
+fineart,robot,sort soda cans,Sort soda cans,13.9759,296.0000
+fineart,robot,sort spices by type,Sort spices by type,18.5019,464.0000
+fineart,robot,sort spring keychains,Sort spring keychains,2.8436,91.0000
+fineart,robot,sort spring keychains into baskets,Sort spring keychains into baskets,0.2581,7.0000
+fineart,robot,sort towels by color in basket,Sort towels by color in basket,3.9243,121.0000
+fineart,robot,sort vases onto shelf,sort vases onto shelf,5.8954,96.0000
+fineart,robot,stack baskets on shelf by color,Stack baskets on shelf by color,31.8675,1208.0000
+fineart,robot,stack canned seafood by type on shelf,Stack canned seafood by type on shelf,18.5784,272.0000
+fineart,robot,stack caps by color,Stack caps by color,0.0413,1.0000
+fineart,robot,stack caps on shelf,Stack caps on shelf,0.0452,1.0000
+fineart,robot,stack cereal on shelf,Stack cereal on shelf,14.7244,363.0000
+fineart,robot,stack plastic plates,Stack plastic plates,7.0785,357.0000
+fineart,robot,stack small to large cups mugs on shelf,Stack small to large cups/mugs on shelf,26.3881,1121.0000
+fineart,robot,stock candles and holders on shelf,Stock candles and holders on shelf,0.2548,7.0000
+fineart,robot,stock candles and vases on shelf,Stock candles and vases on shelf,0.0855,3.0000
+fineart,robot,stock candles on shelf,Stock candles on shelf,0.2181,5.0000
+fineart,robot,stock shelves,Stock shelves,7.5736,46.0000
+fineart,robot,unhang clothes,Unhang clothes,0.1132,1.0000
+fineart,robot,unpack backpack,Unpack backpack,11.7736,83.0000
+fineart,robot,unpack boxes,Unpack boxes,5.8083,45.0000
+fineart,robot,wrap mug,wrap mug,25.8272,197.0000
+fineart,robot,ziptie cables,Ziptie cables,24.4659,226.0000
