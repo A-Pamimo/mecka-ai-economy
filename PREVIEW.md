@@ -2,18 +2,27 @@
 
 **Status: work in progress, shared for feedback. Every figure that depends on matching task labels is preliminary and has not been checked against human labels.**
 
-Prepared 29 November 2026 from public data only.
+Pamimo Akinjide ([pamimoakinjide.com](https://pamimoakinjide.com)). Prepared 29 November 2026 from public data only, and revised 1 December 2026.
 
 ## The question
 
-Robotics companies are deciding which physical tasks to collect training data for. Two things should guide that choice: how much paid work sits behind a task, and how much data already exists for it. Several groups published indices this autumn of which jobs robots can do. I could not find anyone who has set recorded training data against the wage bill. This note is a first attempt.
+Robotics companies are deciding which physical tasks to collect training data for. Two things should guide that choice: how much paid work sits behind a task, and how much data already exists for it. Several groups have published measures of which jobs robots can do, and the next section names them. I have not found one that sets recorded training data against the wage bill. This note is a first attempt.
+
+## What already exists
+
+- **Anthropic, "What work can robots do?" (30 September 2026).** Russell Legate-Yang and Maxim Massenkoff had Anthropic's Claude model rate about 19,000 job tasks from the Occupational Information Network (O\*NET) database, first as physical or not, then on whether a robot can do them today. They report that physical tasks take up 46% of working time, and that robots can do about three-quarters of those tasks in at least some settings. The ratings rest on published evidence of what robots can do, not on training data. The shares are weighted by time and employment, not by pay.
+- **Sartor, Seamans and Thompson, "How exposed is work to robotics?" (working paper, arXiv 2610.24267).** A language model scores 16 robot capabilities against 52 worker abilities listed in O\*NET, and the scores rank occupations, industries and counties. The paper uses no training data and no wage weights.
+- **NVIDIA's explorer for its Human-1M dataset.** NVIDIA links its own task labels to the broad occupation categories of the United States Bureau of Labor Statistics. Finding 2 below starts from that grouping and adds wages, which NVIDIA does not.
+- **OpenAI's GDPval benchmark (2025).** It uses O\*NET tasks and wage data to choose economically valuable tasks for testing artificial intelligence (AI) models, but only for occupations it classes as mainly digital.
+
+The first two measure what robots can do, the third describes one dataset, and the fourth leaves physical work out. None of them sets the volume of recorded training data against the wages paid for the same work. I have not found a published analysis that does, which is not proof that none exists.
 
 ## What is built so far
 
 - **A wage map of physical work in the United States.** Every occupation's pay is split across its tasks, and on to about 2,000 standard work activities, using government occupation and wage data. It covers 98.8% of the national wage bill.
-- **A written method**, reviewed three times and fixed before any result was computed. This first look runs only part of it, and the sections below say where it takes a shortcut.
+- **A written method**, reviewed three times and fixed before any result was computed. The review records are in the private working repository and are not part of this copy. This first look runs only part of the method, and the sections below say where it takes a shortcut.
 - **Task labels and recorded volume** from four public datasets: two of robot data (FineART, DROID) and two of human video (NVIDIA Human-1M, HubEgo-100K). Three of them give hours. HubEgo-100K is counted in episodes only for now.
-- **A first matching** of robot dataset labels to work activities, done twice by two different artificial intelligence (AI) models working independently.
+- **A first matching** of robot dataset labels to work activities, done twice. One pass is a list of ordered keyword rules that Claude Code, Anthropic's AI coding agent, wrote after reading the labels. The other was done by Gemini 3.5 Flash-Lite, a small AI model from Google, which did not see the first set of matches.
 - **A log of where sources and their own files differ**, so every dataset size quoted here can be traced and recomputed. A short version is near the end of this note.
 
 ## Three early findings
@@ -21,6 +30,13 @@ Robotics companies are deciding which physical tasks to collect training data fo
 ### 1. The size of physical work
 
 Work activities that are plainly physical (handling and moving objects, operating machines and vehicles, repairing equipment) account for about **$1.81 trillion** a year in wages, or **17%** of the wage bill. The share stays between 16.6% and 18.0% under eight different ways of splitting pay across occupations and tasks. It is a conservative count: physical work that the occupation database files under other headings, such as moving patients or sorting parcels, is not yet included.
+
+Anthropic's report puts physical tasks at 46% of working time, far above the 17% here. The two figures measure different things, for two reasons.
+
+- **Pay against time.** Physical work pays less than other work. When the same activities are weighted by the number of people employed instead of by pay, their share rises from 17% to 24% (`outputs/preview/side_check_employment_share.json`). Employment counts jobs, not hours, so this is an approximation of a share of time.
+- **A narrower definition.** This note counts an activity as physical only if O\*NET files it under one of six headings. Anthropic rated every task one by one, which can pick up physical work filed under other headings. Most of the remaining gap, from 24% to 46%, probably comes from this difference. Anthropic's time weights and its older O\*NET version (29.3, against 31.0 here) also differ.
+
+The 17% should therefore be read as a deliberately conservative floor, not as a rival estimate.
 
 ### 2. Human video hours against wages
 
@@ -45,7 +61,7 @@ This table uses no AI matching. It combines NVIDIA's own published grouping with
 
 ### 3. Open robot data
 
-- **The open robot data is small.** The two open robot datasets with clear licences hold about **2,100 labelled hours**. The human-video datasets hold more than 100,000.
+- **The open robot data is small.** The two open robot datasets used here hold about **2,100 labelled hours**. The human-video datasets hold more than 100,000.
 - **Most of it is one kind of work.** FineART (1,718 hours, 151 tasks) is the larger of the two. About 90% of its matched hours fall into four kinds of activity: stocking shelves, moving items, sorting, and setting tables. Three of the four sit inside the $1.81 trillion physical total, and together they carry about **$179 billion** in wages, or **10%** of it. The fourth, sorting, is filed under a different heading in the occupation database, so its $34 billion is outside that total. The remaining 90% of physical wages is covered by roughly 100 of FineART's 1,718 hours.
 - **DROID is mostly not work at all.** In a random sample of 300 of its task labels, three in four could not be matched to any work activity. They describe single motions, such as "Close the cupboard" or "Press a button on the remote".
 
@@ -55,25 +71,25 @@ A match here means the label describes the same kind of action as the work activ
 
 | Part | Confidence | Why |
 |---|---|---|
-| Wage map | High | Built from government data by code, with 42 automatic checks. A second AI system rebuilt every wage figure independently, with its own code, and got the same numbers. Two of the four changes it asked for are still open. One concerns error margins, which this note does not quote. The other is the eighth way of splitting pay, which is run here as a side check and is not yet built into the main pipeline. |
+| Wage map | High | Built from government data by code, with 42 automatic checks. This copy runs 38 of them, because it leaves out the HubEgo-100K files. A second AI system, Grok, rebuilt every wage figure independently, with its own code, and got the same numbers. Its review record is in the private working repository, not in this copy. Two of the four changes it asked for are still open. One concerns error margins, which this note does not quote. The other is the eighth way of splitting pay, which is run here as a side check and is not yet built into the main pipeline. |
 | NVIDIA group table | Medium | No matching involved, but it rests on NVIDIA's own grouping rules and on a hand-made mapping between its 25 groups and the 22 wage groups. |
-| FineART at the level of "kind of activity" | Medium | The two models arrive at nearly the same wage figure (9.9% and 10.1%). Wherever they disagree on the exact activity, both stay inside the same five goods-handling activities: stock, move, sort, load and package. I wrote that list of five after seeing the matches, so it describes the disagreement and is not an independent test. |
-| FineART at the level of exact activity | Low | The two models picked the same exact activity for only 53% of the hours both matched. "Stock", "store", "stack" and "move" are too close to tell apart from a short label. |
-| DROID | Low | A 300-label sample, matched by one model only. |
+| FineART at the level of "kind of activity" | Medium | The two matchings arrive at nearly the same wage figure (9.9% and 10.1%). Wherever they disagree on the exact activity, both stay inside the same five goods-handling activities: stock, move, sort, load and package. I wrote that list of five after seeing the matches, so it describes the disagreement and is not an independent test. |
+| FineART at the level of exact activity | Low | The rules and the model picked the same exact activity for only 53% of the hours both matched. "Stock", "store", "stack" and "move" are too close to tell apart from a short label. |
+| DROID | Low | A 300-label sample, matched by Gemini 3.5 Flash-Lite only. |
 
 Not done yet: checking the matching against human labels, which the method requires before anything is published; the model review that would add physical work filed under other headings; and any measure of what robots have actually learned to do.
 
-Left out for now: EgoVerse. Its public pages name three different licences for the data and show three different sizes, so nothing from it is used here.
+Left out for now: EgoVerse. Its public pages name three different licences for the data. They also showed three different sizes when read on 28 November: 1,362 hours in the paper, 4,003 on egoverse.ai, and 7,170 in the explorer hosted on Mecka's partner site (partners.mecka.ai/egoverse). The explorer showed 8,656 hours when the page was read again on 1 December, so the three sizes are probably one growing dataset seen at three dates. Nothing from it is used here until the licence is clear.
 
 ## Where sources and their own files differ
 
 Dataset pages, papers and files do not always give the same number. A difference is not an error by default. The ones that touch this note:
 
-- **DROID.** The paper says 76,000 episodes and 350 hours. The copy of the files I used holds 95,600 episodes and 511 hours, of which 366.9 hours carry a task instruction. I have not established why the counts differ. This note uses the 366.9 labelled hours.
+- **DROID.** The paper says 76,000 episodes and 350 hours. The copy of the files I used holds 95,600 episodes and 511 hours, of which 366.9 hours carry a task instruction. I have not established why the counts differ. This note uses the 366.9 labelled hours. The owners' paper states a Creative Commons Attribution 4.0 licence, while the third-party copy of the files carries an Apache 2.0 tag. This work credits DROID under the owners' statement.
 - **HubEgo-100K.** The page's headline is 20,113 hours, and its frame count divided by 30 frames a second gives 20,106 hours. Both are right. The headline is real video length, which I recomputed from the episode files as 20,113.12 hours, and the cameras run slightly under 30 frames a second. Where this work uses HubEgo hours it uses real video length, as the owners do.
 - **NVIDIA Human-1M.** The published totals match the files exactly. Of the 100,000 hours, 46,165 are not assigned to any occupation group, so the shares above cover the other 53,835.
 
-The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`.
+The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`. Seven of its 16 entries cite source files that are not part of this copy. Six of those were computed in the working repository, and the log marks them as carried over.
 
 ## What this could become
 
@@ -84,7 +100,7 @@ The same pipeline takes any dataset's task list as input. Given a private catalo
 1. Is "recorded data against wage bill" a useful lens for deciding what to collect?
 2. Is the occupation-group level enough, or does it need to go down to individual work activities?
 3. Should human video and robot data be counted together or kept apart? They are kept apart here.
-4. Which licence governs the EgoVerse data? I would like to include it.
+4. Which licence governs the EgoVerse data, and which of its published sizes is current? I would like to include it.
 
 ---
 

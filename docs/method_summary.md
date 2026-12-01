@@ -32,8 +32,8 @@ For each dataset, the code reads every task label and the hours recorded under i
 
 This is the weakest step, and the one where the first look takes a shortcut.
 
-- **FineART, 151 labels.** One model matched every label by written rules that are listed in the code. A second model from a different company matched the same labels independently, without seeing the first set. The note reports how often the two agree.
-- **DROID, 300 labels drawn at random.** Matched by the second model only.
+- **FineART, 151 labels.** The labels were matched twice. The first matching is a list of ordered keyword rules in `src/preview/p1_fineart_match.py`. Claude Code, Anthropic's coding agent, wrote the rules after reading all 151 labels and the 531 physical activities, and the first rule that fits a label decides its match. The second matching was done by Gemini 3.5 Flash-Lite, a small model from Google, using the prompt in `prompts/preview_match_v1.md`. It saw the labels and the candidate activities, but not the first set of matches. The note reports how often the two agree.
+- **DROID, 300 labels drawn at random.** Matched by Gemini 3.5 Flash-Lite only.
 - **NVIDIA Human-1M.** No matching was needed for it. NVIDIA's own assignment of hours to occupation groups is used as published, joined to wage groups through a small hand-made table.
 
 ## What the full method requires that has not been done
@@ -50,4 +50,8 @@ This is the weakest step, and the one where the first look takes a shortcut.
 
 ## Rebuilding it
 
-`README.md` gives the three commands. The wage tables and dataset tables rebuild from the raw files with no model and no key. The two sets of label matches were produced once with language models and are included as they came out.
+`README.md` gives the commands. The wage tables and dataset tables rebuild from the raw files with no model and no key. The rule-based FineART matches also rebuild from the code. The Gemini matches were produced once and are included as they came out.
+
+## Reviews
+
+The written method was reviewed three times before any result was computed, and a second AI system, Grok, rebuilt the wage figures independently with its own code. Those review records are in the private working repository and are not part of this copy. Until a summary of them is added here, a reader cannot check these two statements from this repository alone.
