@@ -1,0 +1,243 @@
+{
+ "run": "2026-11-29T20:40:45Z",
+ "commit": "34b2b4842c55a962d09319cdd54e74af19feb4b5",
+ "snapshots": {
+  "onet": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9",
+  "oews": "852250997ceff9b721ff68f63e877d818f9c1ec8b1b69dd367958faedd5282b2"
+ },
+ "passed": 42,
+ "failed": 0,
+ "datasets_not_in_this_copy": [],
+ "checks": [
+  {
+   "check": "no duplicate keys in data/processed/work_activities.csv",
+   "pass": true,
+   "detail": "2087 rows"
+  },
+  {
+   "check": "2,087 work activities",
+   "pass": true,
+   "detail": 2087
+  },
+  {
+   "check": "531 core physical activities",
+   "pass": true,
+   "detail": 531
+  },
+  {
+   "check": "core counts per heading are 126, 271, 58, 14, 32, 30",
+   "pass": true,
+   "detail": {
+    "4.A.3.a.1": 126,
+    "4.A.3.a.2": 271,
+    "4.A.3.a.3": 58,
+    "4.A.3.a.4": 14,
+    "4.A.3.b.4": 32,
+    "4.A.3.b.5": 30
+   }
+  },
+  {
+   "check": "one core activity has no linked task",
+   "pass": true,
+   "detail": [
+    "4.A.3.b.4.c.6"
+   ]
+  },
+  {
+   "check": "no duplicate keys in data/processed/occupation_wage_bill.csv",
+   "pass": true,
+   "detail": "921 rows"
+  },
+  {
+   "check": "921 occupations have a wage bill (923 less 2 with no wage data)",
+   "pass": true,
+   "detail": 921
+  },
+  {
+   "check": "the two codes without wage data are 11-1031 and 45-3031",
+   "pass": true,
+   "detail": [
+    "11-1031",
+    "45-3031"
+   ]
+  },
+  {
+   "check": "47 wage codes excluded, all 'All Other'",
+   "pass": true,
+   "detail": 47
+  },
+  {
+   "check": "employment joined is below the national total",
+   "pass": true,
+   "detail": "153,469,040 of 155,495,730"
+  },
+  {
+   "check": "wage bill coverage of the national total is 98.81%",
+   "pass": true,
+   "detail": "98.8117%"
+  },
+  {
+   "check": "excluded codes hold about 1.17% of the detailed wage bill",
+   "pass": true,
+   "detail": "1.1732%"
+  },
+  {
+   "check": "exactly four occupations are fed by hourly-only wage codes",
+   "pass": true,
+   "detail": 4
+  },
+  {
+   "check": "no duplicate keys in data/processed/activity_wage_bill.csv",
+   "pass": true,
+   "detail": "2087 rows"
+  },
+  {
+   "check": "activity wage bills sum to the joined occupation wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308 against 10,720,014,257,308"
+  },
+  {
+   "check": "activities with a linked task but no wage bill are the four tied only to 45-3031 (no wage data)",
+   "pass": true,
+   "detail": [
+    "4.A.3.a.2.ac.2",
+    "4.A.3.a.2.ar.1",
+    "4.A.3.a.2.ar.2",
+    "4.A.3.a.2.v.3"
+   ]
+  },
+  {
+   "check": "no activity without a linked task has a wage bill",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "core physical share of the wage bill is 16.88% (pins the task weighting; Grok T-010 R-b)",
+   "pass": true,
+   "detail": "0.168803"
+  },
+  {
+   "check": "variant 'main' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'sens_table' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'category' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'importance' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'equal' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'suppress_drop' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "variant 'physical_links_only' sums to the joined wage bill",
+   "pass": true,
+   "detail": "10,720,014,257,308"
+  },
+  {
+   "check": "exactly 11 occupations with a wage bill have no rated task",
+   "pass": true,
+   "detail": {
+    "some_unrated": 38,
+    "no_rated_task": 11
+   }
+  },
+  {
+   "check": "no duplicate keys in data/interim/labels/droid.csv",
+   "pass": true,
+   "detail": "48485 rows"
+  },
+  {
+   "check": "droid: one layer only, and it is robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "droid: labelled episodes are a whole number no larger than the published 95,600",
+   "pass": true,
+   "detail": "74,697.0"
+  },
+  {
+   "check": "droid: labelled hours are no larger than the published 511.3",
+   "pass": true,
+   "detail": "366.9"
+  },
+  {
+   "check": "no duplicate keys in data/interim/labels/fineart.csv",
+   "pass": true,
+   "detail": "151 rows"
+  },
+  {
+   "check": "fineart: one layer only, and it is robot",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "fineart: labelled episodes are a whole number no larger than the published 40,543",
+   "pass": true,
+   "detail": "40,543.0"
+  },
+  {
+   "check": "fineart: labelled hours are no larger than the published 1,717.9",
+   "pass": true,
+   "detail": "1,717.9"
+  },
+  {
+   "check": "no duplicate keys in data/interim/labels/nvidia_human_1m.csv",
+   "pass": true,
+   "detail": "229168 rows"
+  },
+  {
+   "check": "nvidia_human_1m: one layer only, and it is human_video",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "nvidia_human_1m: labelled episodes are a whole number no larger than the published 3,405,573",
+   "pass": true,
+   "detail": "1,781,276.0"
+  },
+  {
+   "check": "nvidia_human_1m: labelled hours are no larger than the published 100,000.0",
+   "pass": true,
+   "detail": "53,835.1"
+  },
+  {
+   "check": "no duplicate keys in data/interim/labels/hubego_100k.csv",
+   "pass": true,
+   "detail": "106796 rows"
+  },
+  {
+   "check": "hubego_100k: one layer only, and it is human_video",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "hubego_100k: labelled episodes are a whole number no larger than the published 124,991",
+   "pass": true,
+   "detail": "124,991.0"
+  },
+  {
+   "check": "hubego_100k: no hours column filled (episodes only)",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
