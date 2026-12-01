@@ -42,7 +42,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** See D-01
 - **What we found:** 92,233 episodes in the DROID row
 - **Computed from:** data/raw/open_x_embodiment/2026-11-28/dataset_sheet.csv (the Open X-Embodiment dataset list, read 2026-11-28)
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** Three sources, three counts for one dataset. Not resolved.
 - **What this work does about it:** Open X-Embodiment labels are left out of this edition, so only the figures in D-01 and D-02 are used.
 
@@ -62,7 +62,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** Project page robotics-transformer-x.github.io; snapshot data/raw/open_x_embodiment/2026-11-28/site.html
 - **What we found:** 2,419,193 episodes summed over 72 listed datasets (the sheet's own total cell: 2,419,193)
 - **Computed from:** data/raw/open_x_embodiment/2026-11-28/dataset_sheet.csv
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** The list has grown since the page was written (Assumed). Both are right for their dates.
 - **What this work does about it:** Not used in this edition. If used later, the size is taken from the list with its date.
 
@@ -72,7 +72,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** Dataset page huggingface.co/datasets/HubLabs/HubEgo-100K, read 2026-11-29; snapshot data/raw/hubego_100k/2026-11-29/README.md and meta/info.json
 - **What we found:** 20,113.12 hours of real video length (sum of each episode's video end time minus start time); 20,106.3 hours if the 2,171,480,379 frames are divided by exactly 30 per second; the cameras average 29.990 frames per second
 - **Computed from:** data/raw/hubego_100k/2026-11-29/meta/episodes/ (four files) and meta/info.json
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** Both figures are right. They measure slightly different things: the headline is real video length, and frames divided by 30 assumes cameras that run at exactly 30 frames per second, which they do not quite do. The frame count matches the files exactly. Only the page's layout puts the two side by side.
 - **What this work does about it:** Where HubEgo hours are used, we use real video length, the same measure as the owners' headline. This edition uses HubEgo's episode counts only.
 
@@ -82,7 +82,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** Same dataset page as D-07
 - **What we found:** 10,123.54 + 9,989.58 = 20,113.12 hours of real video length
 - **Computed from:** data/raw/hubego_100k/2026-11-29/meta/episodes/, split at episode 72,753 as the release table states
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** Rounding only. Each release was rounded before the two were added.
 - **What this work does about it:** Nothing to correct. Recorded so the one-hour gap is not mistaken for a data problem.
 
@@ -122,7 +122,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** Data description, huggingface.co/datasets/Anthropic/EconomicIndex, folder robot_exposure; snapshot data/raw/anthropic_robot_exposure/2026-11-28/README.md
 - **What we found:** hosting page metadata for the whole repository: license "mit"
 - **Computed from:** data/raw/anthropic_robot_exposure/2026-11-28/hf_dataset_api.json
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** Two statements. The data description is the more specific one. Either licence allows use with credit.
 - **What this work does about it:** Credited as CC BY 4.0. Used for comparison only, never as an input.
 
@@ -132,7 +132,7 @@ To reproduce the computed side: `python3 src/discrepancies.py` from the top fold
 - **Where it says so:** Same data description as D-12
 - **What we found:** 18,796 task rows in Anthropic's file; 18,838 task statements in O*NET 31.0
 - **Computed from:** data/raw/anthropic_robot_exposure/2026-11-28/robot_exposure_tasks.csv and data/raw/onet/2026-11-28/db_31_0_text.zip
-- **Recomputed in this run:** yes
+- **Recomputed in this run:** no: raw files are not in this copy; value carried from the working repository
 - **What it means:** A version difference of 42 tasks, not an error. Anthropic's count matches its own file exactly.
 - **What this work does about it:** This work is built on O*NET 31.0. Any comparison with Anthropic's ratings must first map between the two versions.
 

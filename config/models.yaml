@@ -1,7 +1,7 @@
 # Model roles, version pins and budget caps for Report 1.
 # Protected file (COORDINATION.md section 8). Drafted by claude-code on 2026-11-29.
-# Approval: the human's "Do it all" in chat on 2026-11-29 (decision 0019). The specific models and caps are
-# claude-code's proposal; change them only with a new written approval and a dated decision.
+# Approved by the author on 2026-11-29 (decision 0019). The specific models and caps are claude-code's proposal;
+# change them only with a new written approval and a dated decision.
 #
 # Rules from RESEARCH_PLAN.md section 7 and docs/method.md section 12:
 # - producer and evaluator are different models from different providers;
@@ -12,13 +12,13 @@
 providers:
   anthropic:
     host: api.anthropic.com
-    credential: needed before any run. The secure form cannot hold Anthropic keys; the human must add it as the
-      environment variable ANTHROPIC_API_KEY in the environment's settings.
+    credential: needed before any run. Read from the environment variable ANTHROPIC_API_KEY and never written to
+      any file.
   google:
     host: generativelanguage.googleapis.com
-    endpoint: https://generativelanguage.googleapis.com/v1beta/openai/   # accepts the saved key as a bearer token
-    credential: saved on the session environment on 2026-11-29 and working (model list returned).
-  # OpenAI was removed on 2026-11-29 at the human's request (decision 0023). No OpenAI call was ever made for this
+    endpoint: https://generativelanguage.googleapis.com/v1beta/openai/   # accepts the key as a bearer token
+    credential: supplied by the run environment and never written to any file. Confirmed working on 2026-11-29.
+  # OpenAI was removed on 2026-11-29 at the author's request (decision 0023). No OpenAI call was ever made for this
   # project beyond listing model names.
 
 roles:

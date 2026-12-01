@@ -4,7 +4,7 @@
   python3 src/s5_classify.py pilot         200 of the 1,556 non-core activities, seed 20261129; reports cost
   python3 src/s5_classify.py pilot --dry   no calls: counts the prompt text and prints an estimate only
 
-The pilot is charged to budget line phase_1_method_checks. It does not touch the human's gold sheet.
+The pilot is charged to budget line phase_1_method_checks. It does not touch the author's gold sheet.
 """
 import concurrent.futures, json, random, re, sys
 sys.path.insert(0, "src")
