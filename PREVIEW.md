@@ -10,10 +10,10 @@ Robotics companies are deciding which physical tasks to collect training data fo
 
 ## What already exists
 
-- **Anthropic, "What work can robots do?" (30 September 2026).** Russell Legate-Yang and Maxim Massenkoff had Anthropic's Claude model rate about 19,000 job tasks from the Occupational Information Network (O\*NET) database, first as physical or not, then on whether a robot can do them today. They report that physical tasks take up 46% of working time, and that robots can do about three-quarters of those tasks in at least some settings. The ratings rest on published evidence of what robots can do, not on training data. The shares are weighted by time and employment, not by pay.
-- **Sartor, Seamans and Thompson, "How exposed is work to robotics?" (working paper, arXiv 2610.24267).** A language model scores 16 robot capabilities against 52 worker abilities listed in O\*NET, and the scores rank occupations, industries and counties. The paper uses no training data and no wage weights.
-- **NVIDIA's explorer for its Human-1M dataset.** NVIDIA links its own task labels to the broad occupation categories of the United States Bureau of Labor Statistics. Finding 2 below starts from that grouping and adds wages, which NVIDIA does not.
-- **OpenAI's GDPval benchmark (2025).** It uses O\*NET tasks and wage data to choose economically valuable tasks for testing artificial intelligence (AI) models, but only for occupations it classes as mainly digital.
+- **Anthropic, ["What work can robots do?"](https://www.anthropic.com/research/what-work-can-robots-do) (30 September 2026).** Russell Legate-Yang and Maxim Massenkoff had Anthropic's Claude model rate about 19,000 job tasks from the Occupational Information Network (O\*NET) database, first as physical or not, then on whether a robot can do them today. They report that physical tasks take up 46% of working time, and that robots can do about three-quarters of those tasks in at least some settings. The ratings rest on published evidence of what robots can do, not on training data. The shares are weighted by time and employment, not by pay.
+- **Sartor, Seamans and Thompson, ["How exposed is work to robotics?"](https://arxiv.org/abs/2610.24267) (working paper, 2026).** A language model scores 16 robot capabilities against 52 worker abilities listed in O\*NET, and the scores rank occupations, industries and counties. The paper uses no training data and no wage weights.
+- **NVIDIA's explorer for its [Human-1M dataset](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K).** NVIDIA links its own task labels to the broad occupation categories of the United States Bureau of Labor Statistics. Finding 2 below starts from that grouping and adds wages, which NVIDIA does not.
+- **OpenAI's [GDPval benchmark](https://arxiv.org/abs/2510.04374) (2025).** It uses O\*NET tasks and wage data to choose economically valuable tasks for testing artificial intelligence (AI) models, but only for occupations it classes as mainly digital.
 
 The first two measure what robots can do, the third describes one dataset, and the fourth leaves physical work out. None of them sets the volume of recorded training data against the wages paid for the same work. I have not found a published analysis that does, which is not proof that none exists.
 
@@ -104,4 +104,29 @@ The same pipeline takes any dataset's task list as input. Given a private catalo
 
 ---
 
-Sources: O\*NET 31.0, the Occupational Information Network database (United States Department of Labor; Creative Commons Attribution 4.0 licence, written CC BY 4.0 below); Occupational Employment and Wage Statistics, May 2025 (Bureau of Labor Statistics); NVIDIA PhysicalAI Human-1M 100K subset (CC BY 4.0); FineART (Scale AI and Hugging Face, CC BY 4.0); DROID (CC BY 4.0); HubEgo-100K (Hub Data, Inc., CC BY 4.0). This page includes information from the O\*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O\*NET® is a trademark of USDOL/ETA. The information has been modified; USDOL/ETA has not approved, endorsed, or tested these modifications.
+## References
+
+Full details for everything named in this note. CC BY 4.0 means the Creative Commons Attribution 4.0 licence.
+
+### Data used
+
+- **O\*NET 31.0 Database.** National Center for O\*NET Development, for the United States Department of Labor, Employment and Training Administration. [onetcenter.org/database.html](https://www.onetcenter.org/database.html). CC BY 4.0.
+- **Occupational Employment and Wage Statistics, May 2025, national estimates.** United States Bureau of Labor Statistics. [bls.gov/oes](https://www.bls.gov/oes/). Public domain.
+- **NVIDIA PhysicalAI Human-1M, 100K-hour subset**, and its explorer. NVIDIA. [huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K). CC BY 4.0. The dataset page asks for no particular citation.
+- **FineART.** Choghari, J., Kooijmans, P., Agarwal, M., Ciftci, Y. U., Doriwala, A., Weaver, C., Sivapurapu, M., Yang, K., Wolf, T., Lee, J. and Mannam, P. (2026). "FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation." [arXiv 2609.36416](https://arxiv.org/abs/2609.36416). Released by Scale AI and Hugging Face LeRobot at [huggingface.co/datasets/lerobot/FineART](https://huggingface.co/datasets/lerobot/FineART). CC BY 4.0.
+- **DROID.** Khazatsky, A., Pertsch, K. and co-authors (2024). "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset." [arXiv 2403.12945](https://arxiv.org/abs/2403.12945). CC BY 4.0 as stated in the paper. The files used here come from a third-party copy, cadene/droid_1.0.1 on Hugging Face.
+- **HubEgo-100K.** Amirian, J., Kiani, A., Schaeffer, L., Sprecher, T., Taha, M. and Yadati, K. (2026). "HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning." [arXiv 2611.21938](https://arxiv.org/abs/2611.21938). Dataset by Hub Labs (Hub Data, Inc.) at [huggingface.co/datasets/HubLabs/HubEgo-100K](https://huggingface.co/datasets/HubLabs/HubEgo-100K). CC BY 4.0.
+
+### Named but not used
+
+- **EgoVerse.** Paper: [arXiv 2604.07607](https://arxiv.org/abs/2604.07607). Project page: [egoverse.ai](https://egoverse.ai). Code and contributor guide: [github.com/GaTech-RL2/EgoVerse](https://github.com/GaTech-RL2/EgoVerse). Explorer: [partners.mecka.ai/egoverse](https://partners.mecka.ai/egoverse).
+
+### Earlier work
+
+- Legate-Yang, R. and Massenkoff, M. (30 September 2026). "What work can robots do?" Anthropic. [anthropic.com/research/what-work-can-robots-do](https://www.anthropic.com/research/what-work-can-robots-do).
+- Sartor, S., Seamans, R. and Thompson, N. C. (2026). "How exposed is work to robotics? Occupational, industry, and geographic measures." Working paper. [arXiv 2610.24267](https://arxiv.org/abs/2610.24267).
+- Patwardhan, T., Dias, R., Proehl, E. and co-authors (2025). "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks." OpenAI. [arXiv 2510.04374](https://arxiv.org/abs/2510.04374).
+
+### Required notice
+
+This page includes information from the O\*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O\*NET® is a trademark of USDOL/ETA. The information has been modified; USDOL/ETA has not approved, endorsed, or tested these modifications.

@@ -62,6 +62,7 @@ method.
 
 ## Sources and credit
 
-See `data/SOURCES.csv`. This repository includes information from the O*NET 31.0 Database by the U.S. Department of
+Full references for every dataset and paper are at the end of `PREVIEW.md`. Licences and checksums for each raw file
+are in `data/SOURCES.csv`. This repository includes information from the O*NET 31.0 Database by the U.S. Department of
 Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. O*NET® is a trademark of
 USDOL/ETA. The information has been modified; USDOL/ETA has not approved, endorsed, or tested these modifications.
