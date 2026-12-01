@@ -1,11 +1,11 @@
 # How the numbers were built
 
-This page describes what was actually run for the first look in `PREVIEW.md`. A longer written method exists for the full study. It was fixed before any result was computed, and only part of it has been run so far. The last section lists the differences.
+This page describes what was actually run for the first look in `PREVIEW.md`. A longer written method exists for the full study. It was fixed on 29 November 2026, after the wage tables had been built but before any figure that depends on matching task labels was computed. Only part of it has been run so far. The last section lists the differences.
 
 ## Sources
 
-- **Work and tasks:** the Occupational Information Network database, known as O\*NET, version 31.0, from the United States Department of Labor. It lists 923 occupations with task statements, 18,838 tasks, and 2,087 standard work activities that tasks are filed under.
-- **Jobs and pay:** Occupational Employment and Wage Statistics for May 2025, from the United States Bureau of Labor Statistics. This survey covers employees. It leaves out the self-employed, household workers and most farm work.
+- **Work and tasks:** the Occupational Information Network database, known as O\*NET, version 31.0, from the United States Department of Labor, downloaded from https://www.onetcenter.org/dl_files/database/db_31_0_text.zip. It lists 923 occupations with task statements, 18,838 tasks, and 2,087 standard work activities that tasks are filed under.
+- **Jobs and pay:** Occupational Employment and Wage Statistics for May 2025, from the United States Bureau of Labor Statistics: the national file `national_M2025_dl.xlsx` inside https://www.bls.gov/oes/special-requests/oesm25nat.zip. This survey covers employees. It leaves out the self-employed, household workers and most farm work.
 - **Recorded data:** the metadata files published with FineART and DROID (robot data), and with NVIDIA Human-1M and HubEgo-100K (human video). No video was downloaded.
 
 Every raw file is kept exactly as downloaded, with its web address, the time it was read and a checksum. Every table built from them records which files and which code produced it.
@@ -19,10 +19,10 @@ This rule is deliberately narrow, and it misses real physical work. Sorting, for
 ## The wage bill behind each activity
 
 1. **Each occupation's wage bill** is its employment multiplied by its average annual wage. The joined occupations cover 98.8% of the national wage bill. The rest sits in "all other" wage categories that have no matching occupation in O\*NET.
-2. **Each occupation's wage bill is split across its tasks** by how often each task is done. O\*NET reports, for every task, the share of workers who do it and how frequently. Frequency counts how often a task happens, not how long it takes, which is the main weakness of this step.
+2. **Each occupation's wage bill is split across its tasks** by how often each task is done. O\*NET reports, for every task, the share of workers who do it and how frequently, in seven categories. The categories are turned into 1, 4, 24, 104, 260, 780 and 2,080 occurrences a year, and multiplied by the share of workers who do the task, following Tomlinson and co-authors (2025, appendix B; reference below). Using these weights to split wages is this work's own choice; that paper uses them to count how often work happens across the workforce. Frequency counts how often a task happens, not how long it takes, which is the main weakness of this step.
 3. **Each task's share is passed on to its work activities.** A task filed under several activities is split equally among them.
 
-Because these steps involve choices, the calculation was repeated under seven other rules, such as equal task weights and weights by rated importance. The physical share of the wage bill moves between 16.6% and 18.0% across all eight.
+Because these steps involve choices, the calculation was repeated under seven other rules, such as equal task weights and weights by rated importance (2 to the power of the importance rating, times the share of workers who do the task, from appendix E of the same paper). The physical share of the wage bill moves between 16.6% and 18.0% across all eight.
 
 ## Recorded data
 
@@ -54,4 +54,10 @@ This is the weakest step, and the one where the first look takes a shortcut.
 
 ## Reviews
 
-The written method was reviewed three times before any result was computed, and a second AI system, Grok, rebuilt the wage figures independently with its own code. Those review records are in the private working repository and are not part of this copy. Until a summary of them is added here, a reader cannot check these two statements from this repository alone.
+Every review and check is summarised, with its date, findings, what changed and what is still open, in `docs/review_summary.md`.
+
+## References for the method's choices
+
+- Tomlinson, K., Jaffe, S., Wang, W., Counts, S. and Suri, S. (2025). "Working with AI: Measuring the Applicability of Generative AI to Occupations." Microsoft. arXiv 2507.07935, https://arxiv.org/abs/2507.07935. Appendix B (frequency table and multiplying by the share of workers) and appendix E (importance weights), version 7.
+- Splitting each occupation's wages across its tasks, and splitting a task equally across the work activities it is filed under, are this work's own choices (decision 0010 in the working repository). The written method cites no source for them.
+- Full references for the data are at the end of `PREVIEW.md`.

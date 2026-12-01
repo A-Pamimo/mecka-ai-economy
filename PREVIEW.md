@@ -14,13 +14,14 @@ Robotics companies are deciding which physical tasks to collect training data fo
 - **Sartor, Seamans and Thompson, ["How exposed is work to robotics?"](https://arxiv.org/abs/2610.24267) (working paper, 2026).** A language model scores 16 robot capabilities against 52 worker abilities listed in O\*NET, and the scores rank occupations, industries and counties. The paper uses no training data and no wage weights.
 - **NVIDIA's explorer for its [Human-1M dataset](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K).** NVIDIA links its own task labels to the broad occupation categories of the United States Bureau of Labor Statistics. Finding 2 below starts from that grouping and adds wages, which NVIDIA does not.
 - **OpenAI's [GDPval benchmark](https://arxiv.org/abs/2510.04374) (2025).** It uses O\*NET tasks and wage data to choose economically valuable tasks for testing artificial intelligence (AI) models, but only for occupations it classes as mainly digital.
+- **Aggarwal and Welleck, ["Gym-Anything for Robotics"](https://arxiv.org/abs/2610.40565) (Carnegie Mellon University, October 2026).** It uses O\*NET tasks and the Bureau of Labor Statistics wage bill for May 2025 (employment multiplied by average wage) to choose which kinds of physical work to build robot simulations for. It does not compare recorded robot data with wages or employment.
 
-The first two measure what robots can do, the third describes one dataset, and the fourth leaves physical work out. None of them sets the volume of recorded training data against the wages paid for the same work. I have not found a published analysis that does, which is not proof that none exists.
+The first two measure what robots can do, the third describes one dataset, the fourth leaves physical work out, and the fifth uses wages to decide which simulations to build. None of them sets the volume of recorded training data against the wages paid for the same work. I have not found a published analysis that does, which is not proof that none exists.
 
 ## What is built so far
 
 - **A wage map of physical work in the United States.** Every occupation's pay is split across its tasks, and on to about 2,000 standard work activities, using government occupation and wage data. It covers 98.8% of the national wage bill.
-- **A written method**, reviewed three times and fixed before any result was computed. The review records are in the private working repository and are not part of this copy. This first look runs only part of the method, and the sections below say where it takes a shortcut.
+- **A written method**, fixed on 29 November 2026 before any figure that depends on matching task labels was computed. The wage tables already existed by then; I had approved building them first. A second AI agent, Grok, reviewed three drafts of the method. Each review asked for changes before the method could be fixed. The fixed version answers all of them, but Grok did not check that last version before it was fixed. Every review and check is summarised in `docs/review_summary.md`. This first look runs only part of the method, and the sections below say where it takes a shortcut.
 - **Task labels and recorded volume** from four public datasets: two of robot data (FineART, DROID) and two of human video (NVIDIA Human-1M, HubEgo-100K). Three of them give hours. HubEgo-100K is counted in episodes only for now.
 - **A first matching** of robot dataset labels to work activities, done twice. One pass is a list of ordered keyword rules that Claude Code, Anthropic's AI coding agent, wrote after reading the labels. The other was done by Gemini 3.5 Flash-Lite, a small AI model from Google, which did not see the first set of matches.
 - **A log of where sources and their own files differ**, so every dataset size quoted here can be traced and recomputed. A short version is near the end of this note.
@@ -71,7 +72,7 @@ A match here means the label describes the same kind of action as the work activ
 
 | Part | Confidence | Why |
 |---|---|---|
-| Wage map | High | Built from government data by code, with 42 automatic checks. This copy runs 38 of them, because it leaves out the HubEgo-100K files. A second AI system, Grok, rebuilt every wage figure independently, with its own code, and got the same numbers. Its review record is in the private working repository, not in this copy. Two of the four changes it asked for are still open. One concerns error margins, which this note does not quote. The other is the eighth way of splitting pay, which is run here as a side check and is not yet built into the main pipeline. |
+| Wage map | High | Built from government data by code, with 42 automatic checks, all of which run in this copy. A second AI agent, Grok, rebuilt with its own code every occupation's wage bill, every work activity's wage bill, and the physical share under the seven ways of splitting pay built into the pipeline, by pay and by employment. All matched. It has not rebuilt the group table in finding 2, the FineART wage figures in finding 3, or the eighth way of splitting pay. Of the four changes it asked for, two are done and two are still open. One open change concerns error margins, which this note does not quote. The other is the eighth way of splitting pay, which is run here as a side check and is not yet built into the main pipeline. See `docs/review_summary.md`. |
 | NVIDIA group table | Medium | No matching involved, but it rests on NVIDIA's own grouping rules and on a hand-made mapping between its 25 groups and the 22 wage groups. |
 | FineART at the level of "kind of activity" | Medium | The two matchings arrive at nearly the same wage figure (9.9% and 10.1%). Wherever they disagree on the exact activity, both stay inside the same five goods-handling activities: stock, move, sort, load and package. I wrote that list of five after seeing the matches, so it describes the disagreement and is not an independent test. |
 | FineART at the level of exact activity | Low | The rules and the model picked the same exact activity for only 53% of the hours both matched. "Stock", "store", "stack" and "move" are too close to tell apart from a short label. |
@@ -79,7 +80,7 @@ A match here means the label describes the same kind of action as the work activ
 
 Not done yet: checking the matching against human labels, which the method requires before anything is published; the model review that would add physical work filed under other headings; and any measure of what robots have actually learned to do.
 
-Left out for now: EgoVerse. Its public pages name three different licences for the data. They also showed three different sizes when read on 28 November: 1,362 hours in the paper, 4,003 on egoverse.ai, and 7,170 in the explorer hosted on Mecka's partner site (partners.mecka.ai/egoverse). The explorer showed 8,656 hours when the page was read again on 1 December, so the three sizes are probably one growing dataset seen at three dates. Nothing from it is used here until the licence is clear.
+Left out for now: EgoVerse. Its public pages name three different licences for the data. They also showed three different sizes when read on 28 November: 1,362 hours in the paper, 4,003 on egoverse.ai, and 7,170 in the explorer hosted on Mecka's partner site (partners.mecka.ai/egoverse). When the pages were read again on 1 December, the explorer showed 8,656 hours, 823,550 episodes and 46,416 tasks, while the paper and egoverse.ai were unchanged. The three sizes are probably one growing dataset seen at three dates. Nothing from it is used here until the licence is clear.
 
 ## Where sources and their own files differ
 
@@ -89,7 +90,7 @@ Dataset pages, papers and files do not always give the same number. A difference
 - **HubEgo-100K.** The page's headline is 20,113 hours, and its frame count divided by 30 frames a second gives 20,106 hours. Both are right. The headline is real video length, which I recomputed from the episode files as 20,113.12 hours, and the cameras run slightly under 30 frames a second. Where this work uses HubEgo hours it uses real video length, as the owners do.
 - **NVIDIA Human-1M.** The published totals match the files exactly. Of the 100,000 hours, 46,165 are not assigned to any occupation group, so the shares above cover the other 53,835.
 
-The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`. Seven of its 16 entries cite source files that are not part of this copy. Six of those were computed in the working repository, and the log marks them as carried over.
+The full log, with the file behind each figure and the command that recomputes it, is in `docs/discrepancies.md`. Six of its 16 entries name a snapshot that is not part of this copy, because its licence does not clearly allow sharing it: D-01 and D-06 (the DROID and Open X-Embodiment project pages), D-05 and D-12 (records from the Hugging Face website), and D-10 and D-11 (the EgoVerse paper and web pages). D-02 and D-03 rest on the same DROID project page as D-01. Every computed figure in the log is recomputed in this copy except one, in D-12, which the log marks as carried over from the working repository.
 
 ## What this could become
 
@@ -110,8 +111,8 @@ Full details for everything named in this note. CC BY 4.0 means the Creative Com
 
 ### Data used
 
-- **O\*NET 31.0 Database.** National Center for O\*NET Development, for the United States Department of Labor, Employment and Training Administration. [onetcenter.org/database.html](https://www.onetcenter.org/database.html). CC BY 4.0.
-- **Occupational Employment and Wage Statistics, May 2025, national estimates.** United States Bureau of Labor Statistics. [bls.gov/oes](https://www.bls.gov/oes/). Public domain.
+- **O\*NET 31.0 Database.** National Center for O\*NET Development, for the United States Department of Labor, Employment and Training Administration. Downloaded from [onetcenter.org/dl_files/database/db_31_0_text.zip](https://www.onetcenter.org/dl_files/database/db_31_0_text.zip) on 27 November 2026. CC BY 4.0.
+- **Occupational Employment and Wage Statistics, May 2025, national estimates.** United States Bureau of Labor Statistics. The file `national_M2025_dl.xlsx` inside [bls.gov/oes/special-requests/oesm25nat.zip](https://www.bls.gov/oes/special-requests/oesm25nat.zip), downloaded on 29 November 2026. Public domain.
 - **NVIDIA PhysicalAI Human-1M, 100K-hour subset**, and its explorer. NVIDIA. [huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K](https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K). CC BY 4.0. The dataset page asks for no particular citation.
 - **FineART.** Choghari, J., Kooijmans, P., Agarwal, M., Ciftci, Y. U., Doriwala, A., Weaver, C., Sivapurapu, M., Yang, K., Wolf, T., Lee, J. and Mannam, P. (2026). "FineART: Fine-Grained Annotated Robotic Trajectory Dataset and Vision-Language-Action Model for Bimanual Manipulation." [arXiv 2609.36416](https://arxiv.org/abs/2609.36416). Released by Scale AI and Hugging Face LeRobot at [huggingface.co/datasets/lerobot/FineART](https://huggingface.co/datasets/lerobot/FineART). CC BY 4.0.
 - **DROID.** Khazatsky, A., Pertsch, K. and co-authors (2024). "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset." [arXiv 2403.12945](https://arxiv.org/abs/2403.12945). CC BY 4.0 as stated in the paper. The files used here come from a third-party copy, cadene/droid_1.0.1 on Hugging Face.
@@ -119,13 +120,19 @@ Full details for everything named in this note. CC BY 4.0 means the Creative Com
 
 ### Named but not used
 
-- **EgoVerse.** Paper: [arXiv 2604.07607](https://arxiv.org/abs/2604.07607). Project page: [egoverse.ai](https://egoverse.ai). Code and contributor guide: [github.com/GaTech-RL2/EgoVerse](https://github.com/GaTech-RL2/EgoVerse). Explorer: [partners.mecka.ai/egoverse](https://partners.mecka.ai/egoverse).
+- **EgoVerse.** Punamiya, R., Kareer, S., Liu, Z. and co-authors (2026). "EgoVerse: An Egocentric Human Dataset for Robot Learning from Around the World." [arXiv 2604.07607](https://arxiv.org/abs/2604.07607). Project page: [egoverse.ai](https://egoverse.ai). Code and contributor guide: [github.com/GaTech-RL2/EgoVerse](https://github.com/GaTech-RL2/EgoVerse). Explorer: [partners.mecka.ai/egoverse](https://partners.mecka.ai/egoverse).
 
 ### Earlier work
 
 - Legate-Yang, R. and Massenkoff, M. (30 September 2026). "What work can robots do?" Anthropic. [anthropic.com/research/what-work-can-robots-do](https://www.anthropic.com/research/what-work-can-robots-do).
 - Sartor, S., Seamans, R. and Thompson, N. C. (2026). "How exposed is work to robotics? Occupational, industry, and geographic measures." Working paper. [arXiv 2610.24267](https://arxiv.org/abs/2610.24267).
 - Patwardhan, T., Dias, R., Proehl, E. and co-authors (2025). "GDPval: Evaluating AI Model Performance on Real-World Economically Valuable Tasks." OpenAI. [arXiv 2510.04374](https://arxiv.org/abs/2510.04374).
+- Aggarwal, P. and Welleck, S. (2026). "Gym-Anything for Robotics: Scaling physical simulations with digital agents." Carnegie Mellon University. [arXiv 2610.40565](https://arxiv.org/abs/2610.40565).
+
+### Sources behind the method's choices
+
+- **Task frequency weights.** Tomlinson, K., Jaffe, S., Wang, W., Counts, S. and Suri, S. (2025). "Working with AI: Measuring the Applicability of Generative AI to Occupations." Microsoft. [arXiv 2507.07935](https://arxiv.org/abs/2507.07935). Appendix B of version 7 turns O\*NET's seven frequency categories into 1, 4, 24, 104, 260, 780 and 2,080 occurrences a year and multiplies by the share of workers who do the task. This work uses that table for its main run. Appendix E weights tasks by 2 to the power of their importance rating, times the same share; this work uses that as one of its other ways of splitting pay.
+- **Splitting each occupation's wages across its tasks** in proportion to those weights is this work's own choice (decision 0010 in the working repository). The paper above uses the table to count how often work happens across the workforce, not to split wages. The written method cites no source for this step.
 
 ### Required notice
 
