@@ -1,0 +1,101 @@
+{
+    "codebase_version": "v3.0",
+    "fps": 30,
+    "features": {
+        "observation.images.main": {
+            "dtype": "video",
+            "shape": [
+                1080,
+                1920,
+                3
+            ],
+            "names": [
+                "height",
+                "width",
+                "channels"
+            ],
+            "info": {
+                "video.height": 1080,
+                "video.width": 1920,
+                "video.codec": "h264",
+                "video.pix_fmt": "yuvj420p",
+                "video.fps": 30,
+                "video.channels": 3,
+                "has_audio": false,
+                "video.video_backend": "pyav",
+                "is_depth_map": false,
+                "video.encoding": "113186 episodes recorded at 30 fps: stream copy of the phone's own H.264; 11565 recorded at 60 fps: re-encoded to 30 fps constant (libx264 superfast crf 18); 86 recorded at 30 fps and re-encoded at 30 fps (replacement clips, libx264 medium crf 18); 162 rotated 180 degrees on upside-down stretches (re-encoded, same frames and timestamps), frame k = the source frame nearest to t0 + k/30 s (catalog video_method)"
+            }
+        },
+        "observation.state": {
+            "dtype": "float32",
+            "shape": [
+                6
+            ],
+            "names": [
+                "accel_x_mps2",
+                "accel_y_mps2",
+                "accel_z_mps2",
+                "gyro_x_radps",
+                "gyro_y_radps",
+                "gyro_z_radps"
+            ],
+            "info": {
+                "units": "accel m/s^2 (gravity included; iOS recorded in g, multiplied by 9.80665), gyro rad/s",
+                "frame": "the phone's sensor frame as recorded",
+                "sampling": "linear interpolation of the native samples at the capture time of the frame shown (its timestamp for stream-copied episodes)",
+                "native_samples": "mcap/chunk-CCC.tar: every native sample of every sensor, one MCAP per episode"
+            }
+        },
+        "timestamp": {
+            "dtype": "float32",
+            "shape": [
+                1
+            ],
+            "names": null,
+            "info": {
+                "meaning": "stream-copied episodes: the frame's real time from the episode's first frame, as recorded (frames are not retimed; a phone that dropped frames shows a longer interval there); re-encoded episodes (catalog video_method): k/30"
+            }
+        },
+        "frame_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "episode_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        },
+        "task_index": {
+            "dtype": "int64",
+            "shape": [
+                1
+            ],
+            "names": null
+        }
+    },
+    "total_episodes": 124991,
+    "total_frames": 2171480379,
+    "total_tasks": 56,
+    "chunks_size": 1000,
+    "data_files_size_in_mb": 100,
+    "video_files_size_in_mb": 1,
+    "data_path": "mono/data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+    "video_path": "mono/videos/{video_key}/chunk-{chunk_index:03d}/file-{file_index:03d}.mp4",
+    "robot_type": null,
+    "splits": {
+        "train": "0:124991"
+    }
+}

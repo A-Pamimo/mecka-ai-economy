@@ -1,0 +1,10 @@
+{
+ "output": "data/interim/labels/hubego_100k.csv",
+ "rows": 106796,
+ "sha256": "2c04351444eb7c617224c34fe6a574851bd6b1abd74f7d289cf420b287dac2d9",
+ "code": "src/s4_labels.py",
+ "built_on_commit": "c57bc54d0b3775ef6f8b59758f721d93738216e2",
+ "inputs": {
+  "data/raw/hubego_100k/2026-11-29/mono/meta/annotations.parquet": "867f7a2e1509db6d87435c83ae90face8e14e43011fc954a967a7a2df33697be"
+ }
+}
