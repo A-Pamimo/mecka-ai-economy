@@ -1,0 +1,47 @@
+{
+ "main": {
+  "core_physical_share_of_wages": 0.168803,
+  "core_physical_share_by_employment": 0.242691
+ },
+ "range_by_employment_across_variants": [
+  0.239381,
+  0.257626
+ ],
+ "pay_per_job_in_core_physical_relative_to_all_other_work": 0.6337,
+ "by_variant": {
+  "main": {
+   "core_physical_share_of_wages": 0.168803,
+   "core_physical_share_by_employment": 0.242691
+  },
+  "sens_table": {
+   "core_physical_share_of_wages": 0.168893,
+   "core_physical_share_by_employment": 0.242831
+  },
+  "category": {
+   "core_physical_share_of_wages": 0.169869,
+   "core_physical_share_by_employment": 0.2449
+  },
+  "importance": {
+   "core_physical_share_of_wages": 0.166677,
+   "core_physical_share_by_employment": 0.239381
+  },
+  "equal": {
+   "core_physical_share_of_wages": 0.172362,
+   "core_physical_share_by_employment": 0.248739
+  },
+  "suppress_drop": {
+   "core_physical_share_of_wages": 0.168787,
+   "core_physical_share_by_employment": 0.242687
+  },
+  "physical_links_only": {
+   "core_physical_share_of_wages": 0.180406,
+   "core_physical_share_by_employment": 0.257626
+  }
+ },
+ "note": "Employment counts jobs, not hours; part-time work is not adjusted for.",
+ "inputs": {
+  "data/processed/occupation_wage_bill.csv": "57447402511701a15371e305386e8e384e255a99b78929370b310eb4417158d0",
+  "data/processed/work_activities.csv": "b7bff6cf401b6c20aa93b310e7413a9216fba01111b549bdbe3d080a20fc698e"
+ },
+ "code": "src/preview/p6_employment_share.py"
+}
