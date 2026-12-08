@@ -10,6 +10,7 @@ Every figure that depends on matching task labels is preliminary and has not bee
 | Path | What it is |
 |---|---|
 | `PREVIEW.md` | The first findings, in plain language |
+| `concept-note.pdf` | The two-page concept note: a research function for Mecka and five studies it could publish |
 | `docs/method_summary.md` | How the numbers were built, and what has not been done yet |
 | `docs/discrepancies.md` | Every place a source's stated figure differs from its own files, with what each difference means |
 | `docs/review_summary.md` | Every review and check made while the work was built: what was found, what changed, what is still open |
